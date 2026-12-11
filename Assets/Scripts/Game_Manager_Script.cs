@@ -255,20 +255,42 @@ public class Game_Manager_Script : MonoBehaviour
 
                     case 1:
                         Enemy.transform.GetChild(0).GetComponent<Image>().sprite = Enemy.transform.GetChild(0).GetComponent<Damage_Indicator_manager>().Damage_indicator_Health;
-                        Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = (Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count]).ToString(); ;
+
+                        if (Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count] < 0) // if the money loss number is negative then show a plus sign
+                        {
+                            Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = "+" + ((Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count]) * -1).ToString();
+                        }
+                        else
+                        {
+                            Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count].ToString();
+                        }
 
                         break;
 
                     case 2:
                         Enemy.transform.GetChild(0).GetComponent<Image>().sprite = Enemy.transform.GetChild(0).GetComponent<Damage_Indicator_manager>().Damage_indicator_Mental;
-                        Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count].ToString(); ;
 
+                        if (Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count] < 0) // if the money loss number is negative then show a plus sign
+                        {
+                            Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = "+" + ((Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count]) * -1).ToString();
+                        }
+                        else
+                        {
+                            Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count].ToString();
+                        }
                         break;
 
                     case 3:
                         Enemy.transform.GetChild(0).GetComponent<Image>().sprite = Enemy.transform.GetChild(0).GetComponent<Damage_Indicator_manager>().Damage_indicator_Financial;
-                        Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count].ToString(); ;
 
+                        if (Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count] < 0) // if the money loss number is negative then show a plus sign
+                        {
+                            Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = "+" + ((Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count]) * -1).ToString();
+                        }
+                        else
+                        {
+                            Enemy.transform.GetChild(0).transform.GetChild(1).GetComponent<TextMeshProUGUI>().text = Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count].ToString();
+                        }
                         break;
 
                 }

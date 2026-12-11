@@ -423,7 +423,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
       propertyPath: Health
-      value: 50
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: 4947794653001031567, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -1778,7 +1778,7 @@ GameObject:
   - component: {fileID: 269820340}
   - component: {fileID: 269820339}
   m_Layer: 0
-  m_Name: Bully1 (3)
+  m_Name: Bully3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2105,15 +2105,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.015401312
+      value: 0.04895442
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.015401312
+      value: 0.04895442
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.015401312
+      value: 0.04895442
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2145,11 +2145,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0.010214
+      value: -0.063266
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -3.2
+      value: -4.82
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2684,15 +2684,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.016699333
+      value: 0.02735181
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.016699333
+      value: 0.02735181
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.016699333
+      value: 0.02735181
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2724,11 +2724,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -0.026964
+      value: -0.16
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -3.4
+      value: -4.15
       objectReference: {fileID: 0}
     - target: {fileID: 7484457305723060539, guid: e6d6898e36576b04385eb8821f47df7e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -3735,7 +3735,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d60dca76fb06fb428a02321ca71d6fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy_Control
-  Health: 99
+  Health: 20
   Damage_type: 
   Damage_value: 
   Game_manager_reference: {fileID: 0}
@@ -6996,7 +6996,7 @@ GameObject:
   - component: {fileID: 1641026226}
   - component: {fileID: 1641026225}
   m_Layer: 0
-  m_Name: Slavery plus (1)
+  m_Name: Office chud
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7389,7 +7389,7 @@ GameObject:
   - component: {fileID: 1702098156}
   - component: {fileID: 1702098155}
   m_Layer: 0
-  m_Name: Bully1 (2)
+  m_Name: Bully2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7801,7 +7801,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d60dca76fb06fb428a02321ca71d6fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy_Control
-  Health: 60
+  Health: 120
   Damage_type: 
   Damage_value: 
   Game_manager_reference: {fileID: 0}
@@ -9487,15 +9487,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Game_Manager_Script
   Max_Energy: 3
   Energy: 3
-  Punch_Damage: 4
-  Punch_Bonus_Damage: 0
-  Bonus_Damage_Independent: 0
+  Punch_Damage: 888
+  Punch_Bonus_Damage: 3
+  Bonus_Damage_Independent: 2
   Health: 30
   Max_Health: 40
   Current_Block: 0
   Mental: 30
   Max_Mental: 40
-  Financial: 0
+  Financial: 999
   Turn_number: 1
   Start_bonus_number: 1
   Allowance: 0
@@ -9975,7 +9975,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1d60dca76fb06fb428a02321ca71d6fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy_Control
-  Health: 46
+  Health: 83
   Damage_type: 
   Damage_value: 
   Game_manager_reference: {fileID: 0}
@@ -10405,6 +10405,90 @@ PrefabInstance:
     - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
       propertyPath: Health
       value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: Damage_type.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: Damage_value.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_type.Array.data[0]'
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_type.Array.data[1]'
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_type.Array.data[2]'
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_type.Array.data[3]'
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_type.Array.data[4]'
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_type.Array.data[5]'
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[0]'
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[1]'
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[2]'
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[3]'
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[4]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[5]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[6]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[7]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[8]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[9]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[10]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[11]'
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241449589564124267, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
+      propertyPath: 'Damage_value.Array.data[12]'
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 7608274407702079385, guid: 77986224504514c4eb8d9684e18e3d93, type: 3}
       propertyPath: m_text

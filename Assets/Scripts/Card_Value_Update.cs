@@ -31,7 +31,7 @@ public class Card_Value_Update : MonoBehaviour
                 if (Game_Controller.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage > 0 && Game_Controller.GetComponent<Game_Manager_Script>().Bonus_Damage_Independent > 0) //ifs are for if we have bonus damage or not
                 { 
                     gameObject.transform.GetChild(4).GetComponent<TextMeshProUGUI>().text = "Deal " + Game_Controller.GetComponent<Game_Manager_Script>().Punch_Damage
-                        + " + " + Game_Controller.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage + Game_Controller.GetComponent<Game_Manager_Script>().Bonus_Damage_Independent + " Damage";
+                        + " + " + Game_Controller.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage + " + " + Game_Controller.GetComponent<Game_Manager_Script>().Bonus_Damage_Independent + " Damage";
 
                     gameObject.transform.GetChild(5).transform.GetChild(2).GetComponent<TextMeshProUGUI>().text = Energy_cost.ToString();
                 }
