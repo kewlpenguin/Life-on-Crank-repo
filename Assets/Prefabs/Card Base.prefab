@@ -171,8 +171,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.25, y: -25.76}
-  m_SizeDelta: {x: 40.36, y: 37.38}
+  m_AnchoredPosition: {x: -67.40494, y: -23.175014}
+  m_SizeDelta: {x: 51.9095, y: 42.55}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2275430668346310282
 CanvasRenderer:
@@ -229,11 +229,11 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 5.61
+  m_fontSize: 12.45
   m_fontSizeBase: 5.61
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 2.36
   m_fontSizeMax: 72
   m_fontStyle: 1
   m_HorizontalAlignment: 2
@@ -346,8 +346,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -67.25, y: 35.19995}
-  m_SizeDelta: {x: 57.01, y: 16.74}
+  m_AnchoredPosition: {x: -66.25, y: 31.2731}
+  m_SizeDelta: {x: 72.321, y: 29.1575}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8084541946513769694
 CanvasRenderer:
@@ -404,11 +404,11 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 16.7
+  m_fontSize: 23.2
   m_fontSizeBase: 16.7
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 5
   m_fontSizeMax: 72
   m_fontStyle: 1
   m_HorizontalAlignment: 2
@@ -549,13 +549,13 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5083202948291355521}
-  m_LocalRotation: {x: -0, y: -0, z: -0.70710576, w: 0.70710784}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.0270844, y: 0.933713, z: 0.933713}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 9179379174822505687}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 14.25, y: -1.9000244}
@@ -703,12 +703,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Card_Value_Update
   Is_active_card: 0
+  Is_passive_card: 0
   Is_Choice: 1
+  Was_choosen: 0
   Damage: 
   Block: 0
   Energy_cost: 0
   Card_name: 
   Game_Controller: {fileID: 0}
+  Passive_slot_clone: {fileID: 0}
+  Display_clone: {fileID: 0}
 --- !u!1 &6075479249726204838
 GameObject:
   m_ObjectHideFlags: 0
