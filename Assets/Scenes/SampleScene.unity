@@ -220,6 +220,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 992042686}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -446,6 +450,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1320734980}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -890,6 +898,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Video Game addicion Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1365,6 +1377,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1705066369}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1555,6 +1571,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1842,6 +1862,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1975787594}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1958,6 +1982,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2586,6 +2614,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2807,6 +2839,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clean your house Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2994,6 +3030,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3103,7 +3143,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Sprite
-      value: 
+      value:
       objectReference: {fileID: 3028167878558669875, guid: dfa576026cc64a646bad4ad1f0baa462, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
@@ -3550,6 +3590,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Donate to streamer Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3985,6 +4029,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4096,6 +4144,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1476536489}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4244,6 +4296,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4456,6 +4512,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 784029371}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4855,6 +4915,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Buy get rich quick course Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4966,6 +5030,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5191,6 +5259,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6373,6 +6445,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 582302088}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6606,6 +6682,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1312207467}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6859,6 +6939,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6970,6 +7054,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 264169822}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7346,6 +7434,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sleep in Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7989,6 +8081,10 @@ PrefabInstance:
       propertyPath: m_enableAutoSizing
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3028167878558669875, guid: dfa576026cc64a646bad4ad1f0baa462, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8282,6 +8378,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Manic episode Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9431,6 +9531,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1881015612}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9679,6 +9783,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9865,6 +9973,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ambulance chaser Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9976,6 +10088,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Alchohol addiction Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10412,6 +10528,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Passive_aggressive Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10523,6 +10643,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1023302579}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10634,6 +10758,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11052,6 +11180,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11163,6 +11295,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bully Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11274,6 +11410,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 870041454}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11891,6 +12031,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Emotional scarring Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12002,6 +12146,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1176459995}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12113,6 +12261,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Youtuber Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12224,6 +12376,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12335,6 +12491,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12446,6 +12606,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Go gambling Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12557,6 +12721,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 838599123}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12668,6 +12836,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1432163389}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12779,6 +12951,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 2102018137}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12890,6 +13066,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Looksmax Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13076,6 +13256,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Copium addict Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13187,6 +13371,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13516,6 +13704,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1039712069}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13860,6 +14052,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lemonade Stand Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14330,6 +14526,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -14485,7 +14685,7 @@ PrefabInstance:
       objectReference: {fileID: 151829104}
     - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Sprite
-      value: 
+      value:
       objectReference: {fileID: 3028167878558669875, guid: dfa576026cc64a646bad4ad1f0baa462, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
@@ -15520,6 +15720,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Get bbl Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15631,6 +15835,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Capitalist Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15893,6 +16101,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 975226682}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16004,6 +16216,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16115,6 +16331,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Eat breakfast Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16226,6 +16446,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16957,6 +17181,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17185,6 +17413,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Learn karate Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17372,6 +17604,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17518,6 +17754,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Homeless emporer Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17721,6 +17961,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17837,6 +18081,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 367227684}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18010,6 +18258,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 52091964}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18355,6 +18607,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1981271085}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18466,6 +18722,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 205893800}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18744,6 +19004,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -19425,6 +19689,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 665611761}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20381,6 +20649,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Eat Taco Bell Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20802,6 +21074,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1073507810}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21138,6 +21414,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22325,6 +22605,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sell kidney Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23111,6 +23395,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 787102355}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23232,6 +23520,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Caffeine addiction Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23569,6 +23861,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gooning addiction Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23866,6 +24162,10 @@ PrefabInstance:
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1374670645}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25298,6 +25598,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25532,6 +25836,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Travel Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25840,6 +26148,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -26138,6 +26450,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
