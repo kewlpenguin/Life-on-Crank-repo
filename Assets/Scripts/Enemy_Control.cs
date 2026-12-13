@@ -27,10 +27,19 @@ public class Enemy_Control : MonoBehaviour
                 if (Game_manager_reference.GetComponent<Game_Manager_Script>().Spontaneous)
                 {
                     Take_damage(Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Bonus_Damage_Independent + Random.Range(-2,3));
+                    Game_manager_reference.GetComponent<Game_Manager_Script>().Punch.Play();
+                    if (Game_manager_reference.GetComponent<Game_Manager_Script>().Special) { Game_manager_reference.GetComponent<Game_Manager_Script>().Current_Mental_Block += 1; }
+                    if (Game_manager_reference.GetComponent<Game_Manager_Script>().Get_rich_quick) { Game_manager_reference.GetComponent<Game_Manager_Script>().Financial += 1; }
+                    if (Game_manager_reference.GetComponent<Game_Manager_Script>().Bully) { Game_manager_reference.GetComponent<Game_Manager_Script>().Bully_bonus_damage += 1; Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage += 1; }
+                    if (Game_manager_reference.GetComponent<Game_Manager_Script>().Manic) {  Game_manager_reference.GetComponent<Game_Manager_Script>().Energy_per_turn_spend_counter += 1; }
                 }
                 else
                 {
                     Take_damage(Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Bonus_Damage_Independent);
+                    Game_manager_reference.GetComponent<Game_Manager_Script>().Punch.Play();
+                    if (Game_manager_reference.GetComponent<Game_Manager_Script>().Special) { Game_manager_reference.GetComponent<Game_Manager_Script>().Current_Mental_Block += 1; }
+                    if (Game_manager_reference.GetComponent<Game_Manager_Script>().Get_rich_quick) { Game_manager_reference.GetComponent<Game_Manager_Script>().Financial += 1; }
+                    if (Game_manager_reference.GetComponent<Game_Manager_Script>().Manic) { Game_manager_reference.GetComponent<Game_Manager_Script>().Energy_per_turn_spend_counter += 1; }
                 }
 
                 Debug.Log(Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Damage);
@@ -44,6 +53,7 @@ public class Enemy_Control : MonoBehaviour
             {
                 Game_manager_reference.GetComponent<Game_Manager_Script>().Current_Block += Block_toggle.GetComponent<Card_Value_Update>().Block;
                 Game_manager_reference.GetComponent<Game_Manager_Script>().Energy -= Block_toggle.GetComponent<Card_Value_Update>().Energy_cost;   // punch this enemy and subtract an energy from the player
+                if (Game_manager_reference.GetComponent<Game_Manager_Script>().Manic) { Game_manager_reference.GetComponent<Game_Manager_Script>().Energy_per_turn_spend_counter += 1; }
             }
         }
 
@@ -388,7 +398,6 @@ public class Enemy_Control : MonoBehaviour
         gameObject.transform.GetChild(1).transform.GetChild(3).GetComponent<TextMeshProUGUI>().text = Health.ToString();
         gameObject.transform.GetChild(1).GetComponent<Slider>().value = Health;
 
-
         if (Health <= 0)
         {
             Destroy(gameObject);
@@ -404,7 +413,13 @@ public class Enemy_Control : MonoBehaviour
     }
 
 
-
+    public void Call_looksmax()
+    {
+        if(Health < Game_manager_reference.GetComponent<Game_Manager_Script>().Health)
+        {
+            Health -= 5;
+        }
+    }
 
 
 

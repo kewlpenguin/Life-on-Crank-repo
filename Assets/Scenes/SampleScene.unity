@@ -266,7 +266,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -338,7 +338,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 173.6
+      value: -32.700073
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -4358,7 +4358,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: afa4d059a2dd5aa49a819dc931796571, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: afa4d059a2dd5aa49a819dc931796571, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -5602,7 +5602,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: d88f473052b9f5d4e8b382f1caec3bc8, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: d88f473052b9f5d4e8b382f1caec3bc8, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -11708,7 +11708,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -11780,7 +11780,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 180.3
+      value: -26.000076
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -14098,7 +14098,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -14170,7 +14170,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 175.4
+      value: -30.900085
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -14708,7 +14708,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -14780,7 +14780,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 174.2
+      value: -32.100082
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -15472,7 +15472,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -15544,7 +15544,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 178.4
+      value: -27.900085
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -15923,7 +15923,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 0dae7ecba5a057d4dbd39fda1d91f7dc, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 0dae7ecba5a057d4dbd39fda1d91f7dc, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -19723,7 +19723,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -19795,7 +19795,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 176
+      value: -30.30008
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -22042,7 +22042,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 7778a53787742504bb6ce96a2b386c63, type: 3}
+  m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 7778a53787742504bb6ce96a2b386c63, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -22547,7 +22547,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -22619,7 +22619,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 177.8
+      value: -28.500076
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -22791,7 +22791,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -22867,7 +22867,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 178.3
+      value: -220.1
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -22987,7 +22987,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -23059,7 +23059,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 173.6
+      value: -32.700073
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -23853,7 +23853,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -23925,7 +23925,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 177.8
+      value: -28.500076
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -24755,7 +24755,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -24827,7 +24827,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 179
+      value: -27.30008
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -25497,7 +25497,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
@@ -25569,7 +25569,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 176.6
+      value: -29.700073
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -26266,6 +26266,7 @@ MonoBehaviour:
   Taken_passive_cards_slot_15: {fileID: 1910002337}
   Choice_screen_cover: {fileID: 440590874}
   Choice_made: 0
+  Energy_per_turn_spend_counter: 0
   Allowance: 0
   Mean_parents: 0
   Born_in_the_USA: 0
@@ -26281,12 +26282,14 @@ MonoBehaviour:
   Thirsty_parents: 0
   Gay: 0
   Masochist: 0
+  Masochist_used: 0
   Hard_worker: 0
   Gifted: 0
   Skinny: 0
   Addictive_personality: 0
   Start_bonus_card1: {fileID: 1048083997}
   Start_bonus_card2: {fileID: 285932990}
+  Bully_bonus_damage: 0
   Start_bonuses: []
   Start_bonus_1: 
   Start_bonus_2: 
@@ -26374,6 +26377,7 @@ MonoBehaviour:
   Become_Capitalist: 0
   Ambulance_chaser: 0
   Copium_addict: 0
+  Copium_addict_used: 0
   Homeless_emporer: 0
   Eat_breakfast: 0
   Taco_bell: 0
@@ -26388,6 +26392,7 @@ MonoBehaviour:
   Bully: 0
   Manic: 0
   Passive_aggressive: 0
+  Sleepin: 0
   Mental_last_value: 0
   health_last_value: 0
   financial_last_value: 0

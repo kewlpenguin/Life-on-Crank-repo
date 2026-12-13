@@ -70,6 +70,8 @@ public class Game_Manager_Script : MonoBehaviour
     public GameObject Choice_screen_cover;
     public bool Choice_made = false;
 
+    public int Energy_per_turn_spend_counter;
+
     // starting bonus switches
     public bool Allowance = false;
     public bool Mean_parents = false;
@@ -86,6 +88,7 @@ public class Game_Manager_Script : MonoBehaviour
     public bool Thirsty_parents = false;
     public bool Gay = false;
     public bool Masochist = false;
+    public bool Masochist_used = false;
     public bool Hard_worker = false;
     public bool Gifted = false;
     public bool Skinny = false;
@@ -94,6 +97,9 @@ public class Game_Manager_Script : MonoBehaviour
 
     public GameObject Start_bonus_card1;
     public GameObject Start_bonus_card2;
+
+
+    public int Bully_bonus_damage;
 
 
     public List<string> Start_bonuses;
@@ -214,6 +220,7 @@ public class Game_Manager_Script : MonoBehaviour
     public bool Become_Capitalist = false;
     public bool Ambulance_chaser = false;
     public bool Copium_addict = false;
+    public bool Copium_addict_used = false;
     public bool Homeless_emporer = false;
     public bool Eat_breakfast = false;
     public bool Taco_bell = false;
@@ -228,7 +235,7 @@ public class Game_Manager_Script : MonoBehaviour
     public bool Bully = false;
     public bool Manic = false;
     public bool Passive_aggressive = false;
-
+    public bool Sleepin = false;
 
     public int Mental_last_value;
     public int health_last_value;
@@ -272,6 +279,9 @@ public class Game_Manager_Script : MonoBehaviour
         CheckValue(Mental, "Mental");
         Energy_count_object.GetComponent<TextMeshProUGUI>().text = Energy.ToString() + "/" + Max_Energy.ToString();
 
+        if (Manic && Energy_per_turn_spend_counter >= 5 ) { Mental += 5; Health += 5; Bonus_Damage_Independent += 2; }
+
+        if(Copium_addict && !Copium_addict_used && Mental <=1) { Mental += 20; } //remember, if copium is active and shit we dont want to kill player when below 1 osadd shit to lose con
         // update health bars
         Update_health_values();
 
@@ -362,7 +372,10 @@ public class Game_Manager_Script : MonoBehaviour
     void End_turn_action() // when happens fill energy and take incoming damage
     {
         Energy = Max_Energy;
- 
+        if (Alcohol_addiction && Mental > 0) { Mental -= 1; if (Youtuber) { Financial += 1; } if (Addictive_personality) { Mental -= 1; if (Youtuber) { Financial += 1; } } }
+        if (Sleepin) { Energy -= 1; }
+        if (Clean_house) { Mental += Turn_number; }
+
         foreach (GameObject Enemy in Active_enemies) // first check enemy damage type, then deal the damage accorcingly
         {
             if (Enemy != null)// if the enemy is dead or an error occurs
@@ -381,12 +394,15 @@ public class Game_Manager_Script : MonoBehaviour
                         if(Current_Block < incoming_damage)
                         {
                             Current_Block = 0;
+                            if (Masochist && !Masochist_used) { Health += 4; Masochist_used = true; }
+                         
                         }
                         else if(Current_Block > incoming_damage)
                         {
                             Current_Block -= incoming_damage;
                         }
 
+                        if(incoming_after_block >= 8 && Ambulance_chaser) { Financial += 8; if (Capitalist) { Mental += 1; } }
                         Health -= incoming_after_block; // same as above but with the damage values
                         break;
 
@@ -399,6 +415,7 @@ public class Game_Manager_Script : MonoBehaviour
                         if (Current_Block < incoming_damage1)
                         {
                             Current_Block = 0;
+                            if (Youtuber) { Financial += 1; }
                         }
                         else if (Current_Block > incoming_damage1)
                         {
@@ -423,7 +440,7 @@ public class Game_Manager_Script : MonoBehaviour
                             Current_Block -= incoming_damage2;
                         }
 
-                        Mental -= incoming_after_block2; // same as above but with the damage values
+                        Financial -= incoming_after_block2; // same as above but with the damage values
                         break;
 
                 }
@@ -432,9 +449,29 @@ public class Game_Manager_Script : MonoBehaviour
 
         Turn_number++;
         if (Mean_parents) { Health -= 2;  }
+        if (Sensitive) { Mental += 3; }
         Current_Financial_Block = 0;
         Current_Mental_Block = 0;
         Current_Block = 0; // do start of turn block stuff after this
+        Masochist_used = false;
+
+        foreach(GameObject activeenemy in Active_enemies)
+        {
+            activeenemy.gameObject.GetComponent<Enemy_Control>().Call_looksmax();
+        }
+ 
+
+        if (Caffeine_addiction) { Financial -= 2; if (Addictive_personality) { Financial -= 2; } }
+
+
+        if(Financial < 10 && Homeless)
+        {
+            Current_Financial_Block += 2;
+        }
+
+
+        if (Thick_skin) { Current_Block += 1; }
+
 
         if (Thick_skin) { Current_Block = 1; }
     }
@@ -533,7 +570,7 @@ public class Game_Manager_Script : MonoBehaviour
                     Start_bonuses_given++;
                     break;
 
-                case 5:
+                case 5://done
                     Mean_parents = true; // mean parents -2 health per combat. punches deal 2 bonus damage
                     Start_bonuses[Start_bonuses_given] = "mean parents -2 health per combat. punches deal 2 bonus damage";
                     Start_bonuses_given++;
@@ -556,7 +593,7 @@ public class Game_Manager_Script : MonoBehaviour
                     */
                     break;
 
-               case 8:
+               case 8://done
                    Special = true; // Special: attacking gives 1 mental block
                    Start_bonuses[Start_bonuses_given] = "Special: attacking gives 1 mental block";
                    Start_bonuses_given++;
@@ -570,10 +607,11 @@ public class Game_Manager_Script : MonoBehaviour
                    */
                     break;
 
-               case 10:
+               case 10://done
                    Good_genetics = true; // Good Genetics: punches deal 1 more damage
                    Start_bonuses[Start_bonuses_given] = "Good Genetics: punches deal 1 more damage";
                    Start_bonuses_given++;
+                    Punch_Bonus_Damage += 1;
                    break;
 
                case 11:
@@ -584,13 +622,13 @@ public class Game_Manager_Script : MonoBehaviour
                    */
                     break;
 
-                case 12:
+                case 12: // done
                     Sensitive = true; //Sensitive: Heal 3 mental per combat
                     Start_bonuses[Start_bonuses_given] = "Sensitive: Heal 3 mental per combat";
                     Start_bonuses_given++;
                     break;
 
-                case 13:
+                case 13://done
                     Thick_skin = true; // Thick skin: gives 1 physical block per turn
                     Start_bonuses[Start_bonuses_given] = "Thick skin: gives 1 physical block per turn";
                     Start_bonuses_given++;
@@ -614,7 +652,7 @@ public class Game_Manager_Script : MonoBehaviour
                     */
                     break;
 
-                case 17:
+                case 17: // done
                     Masochist = true; // Masochist: gain 4 hp the first time you take physical damage each combat
                     Start_bonuses[Start_bonuses_given] = "Masochist: gain 4 hp the first time you take physical damage each combat";
                     Start_bonuses_given++;
@@ -649,19 +687,20 @@ public class Game_Manager_Script : MonoBehaviour
         switch (Passive_card_name)
         {
             case "Homeless card": //Become Homeless: While below 10 financial gain a 2 financial shield per turn
-                Homeless = true;
+                Homeless = true; //done
                 break;
 
             case "Emotional scarring card": //If you take mental damage during your turn, gain 2 mental shield
-                Emotional_scarring = true;
+                Emotional_scarring = true; //remember
                 break;
 
             case "Caffeine addiction card": //Start each combat with 2 more energy, Lose 2 financial per combat
-                Caffeine_addiction = true;
+                Caffeine_addiction = true;  // done
                 break;
 
             case "Learn karate card": //Double all bonus punch damage
-                Learn_karate = true;
+                Learn_karate = true;//done
+                Punch_Bonus_Damage *= 2;
                 break;
 
             case "Gooning addiction card": //Start fights with 1 less energy and heal 4 mental, cranking hog yields double mental    side note this does count as an addiction
@@ -669,73 +708,80 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
             case "Capitalist card": //Whenever you gain money, gain 1 mental
-                Capitalist = true;
+                Capitalist = true;//remember
                 break;
 
             case "Ambulance chaser card": //Whenever you take more than 8 damage from a physical attack, gain 8 dollars
-                Ambulance_chaser = true;
+                Ambulance_chaser = true; //done
                 break;
 
             case "Copium addict card": //The first time you would fall below 1 mental, gain 20. 
-                Copium_addict = true; 
+                Copium_addict = true;  //done
                 break;
 
             case "Homeless emporer card": //Deal 2 more damage with anything except your punch
-                Homeless_emporer = true;
+                Homeless_emporer = true; //done
+                Bonus_Damage_Independent += 2;
+                Punch_Bonus_Damage -= 2; // to account for buff accidentally given
+                
                 break;
 
             case "Eat breakfast card": //Start combats with 1 extra energy
-                Eat_breakfast = true;
+                Eat_breakfast = true; // done
                 break;
 
             case "Travel card": //Instantly gain 15 mental and lose 5 money
-                Financial -= 5;
+                Financial -= 5; //done
                 Mental += 15;
                 break;
 
             case "Eat Taco Bell card": //instantly gain 15 mental, lose 1 hp per fight 
-                Mental += 15;
+                Mental += 15; //done
                 Taco_bell = true;
                 break;
 
             case "Get bbl card": // punches deal 2 bonus damage for each 10 hp you have currently
-                Punch_Bonus_Damage += (Health / 10);
+                Punch_Bonus_Damage += (Health / 10); //done
                 break;
 
             case "Looksmax card": //if your hp is higher than the enemies, mog them to death (deal 5 damage per turn)
-                Looksmax = true;
+                Looksmax = true; //done
                 break;
 
             case "Sleep in card": //-1 energy every turn, gain 5 bonus damage on all attacks
-                Bonus_Damage_Independent += 5;
-                Max_Energy -= 1;
+                Sleepin = true; // done
+                Bonus_Damage_Independent += 5; 
                 break;
 
             case "Clean your house card": //-20 mental, gain mental equal to the turn number every turn
-                Mental -= 20;
+                Mental -= 20; // done
+                if (Youtuber) { Financial += 1; }
                 Clean_house = true;
                 break;
 
             case "Alchohol addiction card": // Your mental can go to -20 before losing, if your mental is above 0 take 1 mental damage per turn
-                Alcohol_addiction = true;
+                Alcohol_addiction = true; // remember
                 break;
 
             case "Donate to streamer card": //lose all but 1 financial, if you lose more than 30 all outgoing damage is doubled
+                if(Financial > 30) { Punch_Damage *= 2; Bonus_Damage_Independent *= 2; } // done
                 Financial -= (Financial - 1);
+                
                 Donate_to_streamer = true;
                 break;
 
             case "Buy get rich quick course": //-15 financial, gain 1 financial whenever you hit and enemy
+                Financial -= 15; // done
                 Get_rich_quick = true;
                 break;
 
 
             case "Video Game addicion card": //+5 mental per combat, -2 financial per combat
-                Video_game = true;
+                Video_game = true; // done
                 break;
 
             case "Go gambling card": //-10 financial, random payout done
-                int gamble = Random.Range(0, 100);
+                int gamble = Random.Range(0, 100); // done
                 if(gamble < 11)
                 {
                     Financial += 1;
@@ -752,33 +798,35 @@ public class Game_Manager_Script : MonoBehaviour
                 if (gamble > 89)
                 {
                     Financial += 50;
-                    //play jackpot music
+                    
                 }
                 break;
 
             case "Youtuber card": //Whenever you take mental damage, gain 1 financial
-                Youtuber = true;
+                Youtuber = true; // remember
                 break;
 
             case "Lemonade Stand card": //Gain 4 financial per combat
-                Lemonade = true;
+                Lemonade = true;//done
                 break;
 
             case "Sell kidney card": //lose 3 health, gain 30 financial
-                Health -= 3;
+                Health -= 3;//done
+                if (Youtuber) { Financial += 1; if (Capitalist) { Mental += 1; } }
                 Financial += 30;
+                if (Capitalist) { Mental += 1; }
                 break;
 
             case "Bully card"://gain + 1 bonus punch damage this fight every time you attack
-                Bully = true;
+                Bully = true; // done
                 break;
 
             case "Manic episode card": //if you spend 5 or more energy in a turn, gain 5 mental, 5 health, and 2 permanent bonus damage
-                Manic = true;
+                Manic = true; // remember
                 break;
 
             case "Passive_aggressive card": //Whenever you lose mental, health, or financial on your turn. gain 2 bonus damage this turn
-                Passive_aggressive = true;
+                Passive_aggressive = true; //remember for active cardsa especially
                 break;
         }
     }
@@ -1121,6 +1169,14 @@ public class Game_Manager_Script : MonoBehaviour
             Allowance_call();
             Turn_number = 1;
             Energy = Max_Energy;
+            if (Sleepin) { Energy -= 1; }
+            if (Caffeine_addiction) { Energy += 2; if (Addictive_personality) { Energy += 2; } } 
+            if (Eat_breakfast) { Energy += 1; }
+            if (Taco_bell) { Health -= 1; }
+            if (Video_game) { Financial -= 2; Mental += 5; if (Addictive_personality) { Financial -= 2; Mental += 5; } }
+            if (Lemonade) { Financial += 4; if (Capitalist) { Mental += 1; } }
+            Punch_Bonus_Damage -= Bully_bonus_damage;
+            Bully_bonus_damage = 0;
             Deselect_all_cards();
 
             Debug.Log(Enemy_object.name + "ded lol");
