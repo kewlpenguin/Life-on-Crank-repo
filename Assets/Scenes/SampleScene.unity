@@ -214,7 +214,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (1)
+      value: Homeless Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -245,7 +245,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (22)
+      value: Youtuber card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -471,7 +471,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (6)
+      value: Capitalist card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -999,7 +999,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (20)
+      value: Video Game addicion Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1324,7 +1324,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (1)
+      value: Homeless Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1501,7 +1501,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (12)
+      value: Eat Taco Bell card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -1771,7 +1771,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (13)
+      value: Get bbl Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -1978,7 +1978,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (3)
+      value: Caffeine addiction card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -2174,7 +2174,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (4)
+      value: Learn karate Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -2802,7 +2802,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (14)
+      value: Looksmax Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -3027,7 +3027,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (16)
+      value: Clean your house Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3210,7 +3210,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (10)
+      value: Eat breakfast Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -3368,7 +3368,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (1)
+      value: Homeless card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -3881,7 +3881,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (18)
+      value: Donate to streamer Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4312,7 +4312,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (25)
+      value: Bully Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -4343,7 +4343,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (9)
+      value: Homeless emporer card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -4571,7 +4571,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (9)
+      value: Homeless emporer Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -4703,7 +4703,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (7)
+      value: Ambulance chaser card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -5187,7 +5187,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (19)
+      value: Buy get rich quick course Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5294,7 +5294,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (15)
+      value: Sleep in Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -5519,7 +5519,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (21)
+      value: Go gambling Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -6621,7 +6621,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (15)
+      value: Sleep in card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -6854,7 +6854,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (13)
+      value: Get bbl card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -7187,7 +7187,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (6)
+      value: Capitalist Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -7218,7 +7218,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (18)
+      value: Donate to streamer card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -7678,7 +7678,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (15)
+      value: Sleep in Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8614,7 +8614,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (26)
+      value: Manic episode Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9679,7 +9679,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (24)
+      value: Sell kidney card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -10007,7 +10007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (20)
+      value: Video Game addicion Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -10197,7 +10197,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (7)
+      value: Ambulance chaser Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10308,7 +10308,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (17)
+      value: Alchohol addiction Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10771,7 +10771,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (21)
+      value: Go gambling card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -10962,7 +10962,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (8)
+      value: Copium addict Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -11380,7 +11380,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (18)
+      value: Donate to streamer Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -11495,7 +11495,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (25)
+      value: Bully Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11522,7 +11522,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (25)
+      value: Bully card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -12223,7 +12223,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (2)
+      value: Emotional scarring Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12250,7 +12250,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (23)
+      value: Lemonade Stand card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -12445,7 +12445,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (22)
+      value: Youtuber Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12552,7 +12552,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (7)
+      value: Ambulance chaser Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -12663,7 +12663,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (5)
+      value: Gooning addiction Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -12778,7 +12778,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (21)
+      value: Go gambling Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12916,7 +12916,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (4)
+      value: Learn karate card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -13027,7 +13027,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (11)
+      value: Travel card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -13222,7 +13222,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (14)
+      value: Looksmax Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13408,7 +13408,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (8)
+      value: Copium addict Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13515,7 +13515,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (26)
+      value: Manic episode Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -13764,7 +13764,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (14)
+      value: Looksmax card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -14192,7 +14192,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (23)
+      value: Lemonade Stand Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14658,7 +14658,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (16)
+      value: Clean your house Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -15852,7 +15852,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (13)
+      value: Get bbl Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15963,7 +15963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (6)
+      value: Capitalist Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16141,7 +16141,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (2)
+      value: Emotional scarring card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -16332,7 +16332,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (17)
+      value: Alchohol addiction Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -16447,7 +16447,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (10)
+      value: Eat breakfast Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16554,7 +16554,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (23)
+      value: Lemonade Stand Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -17285,7 +17285,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (2)
+      value: Emotional scarring Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -17517,7 +17517,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (4)
+      value: Learn karate Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17700,7 +17700,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (24)
+      value: Sell kidney Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -17850,7 +17850,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (9)
+      value: Homeless emporer Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18049,7 +18049,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (19)
+      value: Buy get rich quick course Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -18085,7 +18085,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (19)
+      value: Buy get rich quick course
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -18259,7 +18259,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (20)
+      value: Video Game addicion card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -18604,7 +18604,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (5)
+      value: Gooning addiction card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -18715,7 +18715,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (16)
+      value: Clean your house card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -19073,7 +19073,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (12)
+      value: Eat Taco Bell Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -19674,7 +19674,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (26)
+      value: Manic episode card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -20715,7 +20715,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (12)
+      value: Eat Taco Bell Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21052,7 +21052,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (8)
+      value: Copium addict card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -22659,7 +22659,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (24)
+      value: Sell kidney Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23361,7 +23361,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (17)
+      value: Alchohol addiction card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -23566,7 +23566,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (3)
+      value: Caffeine addiction Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23903,7 +23903,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (5)
+      value: Gooning addiction Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24116,7 +24116,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1456582386404073800, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Name
-      value: Choice passive base Variant (10)
+      value: Eat breakfast card
       objectReference: {fileID: 0}
     - target: {fileID: 3178349797687372600, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Pivot.x
@@ -25628,7 +25628,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (22)
+      value: Youtuber Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -25866,7 +25866,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7338112050560119841, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Name
-      value: Slot Passive base Variant (11)
+      value: Travel Slot
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -26170,7 +26170,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (11)
+      value: Travel Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
@@ -26468,7 +26468,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
-      value: Display Stats Base Variant (3)
+      value: Caffeine addiction Display
       objectReference: {fileID: 0}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_IsActive
