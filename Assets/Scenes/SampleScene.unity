@@ -216,14 +216,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 992042686}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -256,6 +256,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Gain 3 Mental. Costs 1 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Crank Hog
@@ -263,6 +267,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1020978018152578238, guid: b5763a0d82025053bc4cde3e108b786c, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Crank Hog
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -326,7 +338,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 173.6
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -344,18 +356,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Crank Hog'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Gain 3 Mental. Costs 1 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1020978018152578238, guid: b5763a0d82025053bc4cde3e108b786c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -458,14 +458,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1320734980}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -826,6 +826,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 771139322}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -910,10 +914,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Video Game addicion Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1385,14 +1385,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1705066369}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1575,6 +1575,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2305160960249485855, guid: 5ddbf4de4be65bb0b6f2cd31cc59854a, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Get bbl Display
@@ -1585,7 +1589,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1870,14 +1874,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1975787594}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1986,6 +1990,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Learn karate Display
@@ -1996,7 +2004,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2618,6 +2626,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Looksmax Display
@@ -2628,7 +2640,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2657,6 +2669,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1217533148}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -2741,10 +2757,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clean your house Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2924,6 +2936,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Eat breakfast Display
@@ -2934,7 +2950,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3045,7 +3061,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3028167878558669875, guid: dfa576026cc64a646bad4ad1f0baa462, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
@@ -3408,6 +3424,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 867553828}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -3492,10 +3512,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Donate to streamer Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3923,6 +3939,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Bully Display
@@ -3933,7 +3953,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4042,14 +4062,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1476536489}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4190,6 +4210,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Homeless emporer Display
@@ -4200,7 +4224,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4410,14 +4434,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 784029371}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4733,6 +4757,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1493235026}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -4817,10 +4845,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Buy get rich quick course Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4924,6 +4948,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Sleep in Display
@@ -4934,7 +4962,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5153,6 +5181,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Go gambling Display
@@ -5163,7 +5195,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6343,14 +6375,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 582302088}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6580,14 +6612,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1312207467}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6833,6 +6865,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Capitalist Display
@@ -6843,7 +6879,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6952,14 +6988,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 264169822}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7142,6 +7178,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 375837423}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -7226,10 +7266,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sleep in Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3395430586310834008, guid: ea5e44dad70b581fb8385f6d536a4fb8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7875,7 +7911,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3028167878558669875, guid: dfa576026cc64a646bad4ad1f0baa462, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8086,6 +8122,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1085138061}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -8170,10 +8210,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Manic episode Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9209,14 +9245,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1881015612}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9457,6 +9493,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Video Game addicion Display
@@ -9467,7 +9507,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9571,6 +9611,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 997832365}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -9655,10 +9699,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ambulance chaser Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9686,6 +9726,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1355528543}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -9770,10 +9814,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Alchohol addiction Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10121,6 +10161,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1754134796}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -10205,10 +10249,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Passive_aggressive Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10316,14 +10356,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1023302579}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10427,6 +10467,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Copium addict Display
@@ -10437,7 +10481,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10739,6 +10783,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Donate to streamer Display
@@ -10749,7 +10797,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 391142426826438656, guid: be6f7e397b405b7a9401c1f39f71f928, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10778,6 +10826,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 271540997}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -10862,10 +10914,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bully Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10973,14 +11021,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 870041454}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 252832722809456982, guid: 57723d4a59335298b4a5be70d1a66842, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11083,6 +11131,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Lose 2 Financial. Gain 1 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Energy drink
@@ -11090,6 +11142,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6324106167696351281, guid: 6bbe08af9f99d1641832e53b8aa09381, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Energy drink
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -11153,7 +11213,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 180.3
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -11171,18 +11231,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Energy drink'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Lose 2 Financial. Gain 1 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: -6324106167696351281, guid: 6bbe08af9f99d1641832e53b8aa09381, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11526,6 +11574,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1426201490}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -11610,10 +11662,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Emotional scarring Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11721,14 +11769,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1176459995}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11756,6 +11804,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 2097347491}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -11840,10 +11892,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Youtuber Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11947,6 +11995,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Ambulance chaser Display
@@ -11957,7 +12009,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 4319138782834444240, guid: bd8e14a85df756d68c0da87063a03c2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12062,6 +12114,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Gooning addiction Display
@@ -12072,7 +12128,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12101,6 +12157,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 383694971}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -12185,10 +12245,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Go gambling Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2940182982130001401, guid: c7baab9808ee5946ac9db8d1258f69fc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12296,14 +12352,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 838599123}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12411,14 +12467,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1432163389}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12526,14 +12582,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 2102018137}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12561,6 +12617,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 199173827}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -12645,10 +12705,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Looksmax Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12751,6 +12807,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 857749100}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -12835,10 +12895,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Copium addict Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -12942,6 +12998,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Manic episode Display
@@ -12952,7 +13012,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13279,14 +13339,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1039712069}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 4228757114998062712, guid: 568166e45b575eeab6bf1cde162595a1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13314,6 +13374,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Deal 6 damage. Gain 6 Physical Block and 6 Mental Block. Costs 3 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Stop sign
@@ -13321,6 +13385,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1898995803707922554, guid: 35fc1ede1bf1582e9ca298c2bbd8a48b, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Stop sign
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -13384,7 +13456,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 175.4
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -13402,18 +13474,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Stop sign'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Deal 6 damage. Gain 6 Physical Block and 6 Mental Block. Costs 3 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1898995803707922554, guid: 35fc1ede1bf1582e9ca298c2bbd8a48b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13559,6 +13619,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1386529988}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -13643,10 +13707,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Lemonade Stand Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13924,6 +13984,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Gain 4 Mental Block. Costs 1 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: It is what it is
@@ -13934,8 +13998,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 1267241176927223256, guid: 993cf38e522c5cb6bf0b75f6a6625ebe, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: It is what it is
+      objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -13998,7 +14066,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 174.2
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -14015,14 +14083,6 @@ PrefabInstance:
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'It is what it is'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Gain 4 Mental Block. Costs 1 Energy.'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14117,6 +14177,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Clean your house Display
@@ -14127,7 +14191,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14284,7 +14348,7 @@ PrefabInstance:
       objectReference: {fileID: 151829104}
     - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3028167878558669875, guid: dfa576026cc64a646bad4ad1f0baa462, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
@@ -14569,8 +14633,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -66.33, y: -25.76}
-  m_SizeDelta: {x: 40.36, y: 37.38}
+  m_AnchoredPosition: {x: -65.42, y: -25.76}
+  m_SizeDelta: {x: 59.78, y: 37.38}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1260674727
 MonoBehaviour:
@@ -14619,11 +14683,11 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 5.61
+  m_fontSize: 10.9
   m_fontSizeBase: 5.61
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 3.8
   m_fontSizeMax: 72
   m_fontStyle: 1
   m_HorizontalAlignment: 2
@@ -14684,6 +14748,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Gain 3 Financial. Costs 2 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Only fans
@@ -14694,8 +14762,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3175791490816762530, guid: 83dccee5b2f65858a3982c90e9c67805, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Only fans
+      objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -14758,7 +14830,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 178.4
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -14775,14 +14847,6 @@ PrefabInstance:
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Only fans'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Gain 3 Financial. Costs 2 Energy.'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15243,6 +15307,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 114522040}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -15327,10 +15395,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Get bbl Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1825746057370505374, guid: e2daa41ff1ad5ed482391e0dc6436152, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15358,6 +15422,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 534164765}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -15442,10 +15510,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Capitalist Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1692061821331595836, guid: 88921a31fdea59c787496e57a2ebdd1b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15704,14 +15768,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 975226682}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15815,6 +15879,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Alchohol addiction Display
@@ -15825,7 +15893,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15854,6 +15922,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 217391042}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -15938,10 +16010,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Eat breakfast Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16045,6 +16113,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Lemonade Stand Display
@@ -16055,7 +16127,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 2009103028678111066, guid: 7d99251f5e4a544c99a0554f294a9bc7, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16780,6 +16852,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Emotional scarring Display
@@ -16790,7 +16866,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3895530728830070919, guid: 88d878dc8dfd5a619084b0f67c9d98d0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16936,6 +17012,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 158082166}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -17020,10 +17100,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Learn karate Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3701769166396034459, guid: d01c469d3c4d5129ae7ce4d5444de022, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17203,6 +17279,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Sell kidney Display
@@ -17213,7 +17293,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17277,6 +17357,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 285652785}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -17361,10 +17445,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Homeless emporer Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 686218587637924877, guid: 53b63a50dee655be9ef188ef190ac2c0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17560,6 +17640,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Buy get rich quick course Display
@@ -17570,7 +17654,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17684,14 +17768,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 367227684}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1027329458872150119, guid: 6ffa98bdbf5e5c07a8dc7091628f390e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17861,14 +17945,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 52091964}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3003867123246244238, guid: 9079a4078ab951c59b3f767246fec4dd, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18210,14 +18294,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1981271085}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18325,14 +18409,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 205893800}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2236923394708212754, guid: 81dd063abbb55bd398c29a627ce49f2d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18603,6 +18687,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Eat Taco Bell Display
@@ -18613,7 +18701,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18642,6 +18730,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Deal 12 damage. Costs 2 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Pocket knife
@@ -18649,6 +18741,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1637314500917778570, guid: abc4626967eb5850ab72f6c8e3c728d6, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Pocket knife
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -18712,7 +18812,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 176
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -18730,18 +18830,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Pocket knife'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Deal 12 damage. Costs 2 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1637314500917778570, guid: abc4626967eb5850ab72f6c8e3c728d6, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -19304,14 +19392,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 665611761}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2620671005388445574, guid: 25dd11357ca854b59d525a54c944ab70, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20184,6 +20272,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1589610356}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -20268,10 +20360,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Eat Taco Bell Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1010597299288063427, guid: 6d5b965261535187bc54076de3bf4c8e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -20689,14 +20777,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1073507810}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 886108418842763880, guid: 1f567e5421135cc9966a1681042c9cc1, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21025,6 +21113,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Passive_aggressive Display
@@ -21035,7 +21127,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 2448238656842132088, guid: d70f69e4f6f9579199f4744e262ad006, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21326,6 +21418,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Lose 4 Mental. Gain 1 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Doom scroll
@@ -21333,6 +21429,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 532188339706910043, guid: 8868f9534bce55b790d5aea13ffef73f, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Doom scroll
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -21396,7 +21500,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 177.8
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -21414,18 +21518,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Doom scroll'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Lose 4 Mental. Gain 1 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 532188339706910043, guid: 8868f9534bce55b790d5aea13ffef73f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21565,6 +21657,15 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Block for 0. This card's Block increases by 1 each time you play it.
+        Costs 1 Energy.
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_fontSize
+      value: 6.15
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Hit vape
@@ -21572,6 +21673,18 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2403547248361287027, guid: 1c9ed427009a5d72831da62f9080199f, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Hit vape
+      objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_fontSize
+      value: 17.35
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -21635,7 +21748,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 178.3
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -21653,18 +21766,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Hit vape'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Block for 0. This card''s Block increases by 1 each time you play it. Costs 1 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2403547248361287027, guid: 1c9ed427009a5d72831da62f9080199f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21757,6 +21858,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Deal 5 Punch damage. Costs 1 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Boxing gloves
@@ -21764,6 +21869,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1594813760004775478, guid: f64954da35155af5af9e3f89b884c63b, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Boxing gloves
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -21827,7 +21940,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 173.6
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -21845,18 +21958,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Boxing gloves'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Deal 5 Punch damage. Costs 1 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 1594813760004775478, guid: f64954da35155af5af9e3f89b884c63b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22066,6 +22167,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1445836743}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -22150,10 +22255,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sell kidney Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 249242272997948160, guid: a039fe0b209b5685969382933f02076d, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22623,6 +22724,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Deal 2 damage. Costs 0 Energy most of the time; sometimes costs 1 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Nerf gun
@@ -22630,6 +22735,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 178844042094599859, guid: 164eab77cc005327ad816b24d4c16ed9, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Nerf gun
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -22693,7 +22806,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 177.8
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -22711,18 +22824,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Nerf gun'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Deal 2 damage. Costs 0 Energy most of the time; sometimes costs 1 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 178844042094599859, guid: 164eab77cc005327ad816b24d4c16ed9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22948,14 +23049,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 787102355}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 3202337833630967848, guid: 887f39bb244e5456816dc40e739d49b0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22993,6 +23094,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 2144737054}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -23077,10 +23182,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Caffeine addiction Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23334,6 +23435,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 1003341315}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -23418,10 +23523,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gooning addiction Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 999784347213506097, guid: 06c636823815519f9daf9b23f9a9b6cc, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23525,6 +23626,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Gain 4 Financial Block. Costs 1 Energy.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Coupon
@@ -23532,6 +23637,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2541396179535876713, guid: 0a839f6cd9ca5beaa5e6344fe0b2bb2f, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Coupon
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -23595,7 +23708,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 179
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -23613,18 +23726,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Coupon'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Gain 4 Financial Block. Costs 1 Energy.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2541396179535876713, guid: 0a839f6cd9ca5beaa5e6344fe0b2bb2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23727,14 +23828,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     - target: {fileID: 4787434961715575759, guid: e82130c2a275146459fa9890245c1170, type: 3}
       propertyPath: Passive_slot_clone
       value: 
       objectReference: {fileID: 1374670645}
-    - target: {fileID: 3903764777954485817, guid: e82130c2a275146459fa9890245c1170, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2026151326094872851, guid: 45159ad59f9e597cba1939272c485357, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24147,8 +24248,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -67.310005, y: 35.2}
-  m_SizeDelta: {x: 57.01, y: 16.74}
+  m_AnchoredPosition: {x: -65.93, y: 34.93}
+  m_SizeDelta: {x: 85.6, y: 27.58}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2033585119
 MonoBehaviour:
@@ -24197,11 +24298,11 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 16.7
+  m_fontSize: 24.65
   m_fontSizeBase: 16.7
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 4.4
   m_fontSizeMax: 72
   m_fontStyle: 1
   m_HorizontalAlignment: 2
@@ -24267,6 +24368,10 @@ PrefabInstance:
       propertyPath: Is_Choice
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Gain 3 Energy. Lose 5 Health and 5 Mental.
+      objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
       value: Bag of coke
@@ -24274,6 +24379,14 @@ PrefabInstance:
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 2212138473197816757, guid: b8d83460b0455086b68d49852a40b8da, type: 3}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: Bag of coke
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
@@ -24337,7 +24450,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 176.6
       objectReference: {fileID: 0}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -24355,18 +24468,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Bag of coke'
-      objectReference: {fileID: 0}
-    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_text
-      value: 'Gain 3 Energy. Lose 5 Health and 5 Mental.'
-      objectReference: {fileID: 0}
-    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 2212138473197816757, guid: b8d83460b0455086b68d49852a40b8da, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25171,6 +25272,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Youtuber Display
@@ -25181,7 +25286,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 3498026581585604788, guid: fcc1860795805bb0b9dff1a71eeb19c9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25333,6 +25438,10 @@ PrefabInstance:
       propertyPath: Display_clone
       value: 
       objectReference: {fileID: 2129577972}
+    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     - target: {fileID: 6772045756234055249, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -25417,10 +25526,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Travel Slot
       objectReference: {fileID: 0}
-    - target: {fileID: 5173530483987460944, guid: 2818d3aec5d187b48b087f054ca6239a, type: 3}
-      propertyPath: m_Sprite
-      value:
-      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25721,6 +25826,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1688249171492829281, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     - target: {fileID: 3852822035288915728, guid: a50c2d9dd4fac1747a863b74c0315759, type: 3}
       propertyPath: m_Name
       value: Travel Display
@@ -25731,7 +25840,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 540215664837874458, guid: acc060bfb83e549d85bf6737a66dffda, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -26033,7 +26142,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value:
+      value: 
       objectReference: {fileID: 698287360174295956, guid: 8ff50d0fdb66530c9fa07b042f9ffa1f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
