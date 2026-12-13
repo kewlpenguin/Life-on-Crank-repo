@@ -258,7 +258,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (11)
+      value: Crank Hog
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -344,6 +344,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Crank Hog'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Gain 3 Mental. Costs 1 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1020978018152578238, guid: b5763a0d82025053bc4cde3e108b786c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11073,7 +11085,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (5)
+      value: Energy drink
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -11159,6 +11171,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Energy drink'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Lose 2 Financial. Gain 1 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: -6324106167696351281, guid: 6bbe08af9f99d1641832e53b8aa09381, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13292,7 +13316,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (7)
+      value: Stop sign
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -13378,6 +13402,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Stop sign'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Deal 6 damage. Gain 6 Physical Block and 6 Mental Block. Costs 3 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1898995803707922554, guid: 35fc1ede1bf1582e9ca298c2bbd8a48b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13890,7 +13926,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (2)
+      value: It is what it is
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -13898,8 +13934,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 5300596944447020233, guid: 45dc68b0ab38e2d4cb1831792904b16d, type: 3}
+      value:
+      objectReference: {fileID: 1267241176927223256, guid: 993cf38e522c5cb6bf0b75f6a6625ebe, type: 3}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -13979,6 +14015,14 @@ PrefabInstance:
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'It is what it is'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Gain 4 Mental Block. Costs 1 Energy.'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -14642,7 +14686,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (1)
+      value: Only fans
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -14650,8 +14694,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -2879244530755265006, guid: 42e620b95b12a0a4db322ef032bd3ed8, type: 3}
+      value:
+      objectReference: {fileID: 3175791490816762530, guid: 83dccee5b2f65858a3982c90e9c67805, type: 3}
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Pivot.x
       value: 0.08
@@ -14731,6 +14775,14 @@ PrefabInstance:
     - target: {fileID: 9179379174822505687, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Only fans'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Gain 3 Financial. Costs 2 Energy.'
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18592,7 +18644,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (4)
+      value: Pocket knife
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -18678,6 +18730,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Pocket knife'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Deal 12 damage. Costs 2 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1637314500917778570, guid: abc4626967eb5850ab72f6c8e3c728d6, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21264,7 +21328,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (3)
+      value: Doom scroll
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -21350,6 +21414,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Doom scroll'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Lose 4 Mental. Gain 1 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 532188339706910043, guid: 8868f9534bce55b790d5aea13ffef73f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21491,7 +21567,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base
+      value: Hit vape
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -21577,6 +21653,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Hit vape'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Block for 0. This card''s Block increases by 1 each time you play it. Costs 1 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2403547248361287027, guid: 1c9ed427009a5d72831da62f9080199f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21671,7 +21759,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (10)
+      value: Boxing gloves
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -21757,6 +21845,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Boxing gloves'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Deal 5 Punch damage. Costs 1 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 1594813760004775478, guid: f64954da35155af5af9e3f89b884c63b, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -22525,7 +22625,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (6)
+      value: Nerf gun
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -22611,6 +22711,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Nerf gun'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Deal 2 damage. Costs 0 Energy most of the time; sometimes costs 1 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 178844042094599859, guid: 164eab77cc005327ad816b24d4c16ed9, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -23415,7 +23527,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (8)
+      value: Coupon
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -23501,6 +23613,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Coupon'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Gain 4 Financial Block. Costs 1 Energy.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2541396179535876713, guid: 0a839f6cd9ca5beaa5e6344fe0b2bb2f, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -24145,7 +24269,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_Name
-      value: Card Base (9)
+      value: Bag of coke
       objectReference: {fileID: 0}
     - target: {fileID: 5138221255732389543, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
       propertyPath: m_IsActive
@@ -24231,6 +24355,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8535315598117029153, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Bag of coke'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3221577941241667734, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_text
+      value: 'Gain 3 Energy. Lose 5 Health and 5 Mental.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 7301607772319539670, guid: 915af72c81c9379448b4f7b7b06e68a7, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 2212138473197816757, guid: b8d83460b0455086b68d49852a40b8da, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
