@@ -4358,9 +4358,9 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: afa4d059a2dd5aa49a819dc931796571, type: 3}
   m_Resource: {fileID: 8300000, guid: afa4d059a2dd5aa49a819dc931796571, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -5602,9 +5602,9 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: d88f473052b9f5d4e8b382f1caec3bc8, type: 3}
   m_Resource: {fileID: 8300000, guid: d88f473052b9f5d4e8b382f1caec3bc8, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -15923,9 +15923,9 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 0dae7ecba5a057d4dbd39fda1d91f7dc, type: 3}
   m_Resource: {fileID: 8300000, guid: 0dae7ecba5a057d4dbd39fda1d91f7dc, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -22042,9 +22042,9 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 7778a53787742504bb6ce96a2b386c63, type: 3}
   m_Resource: {fileID: 8300000, guid: 7778a53787742504bb6ce96a2b386c63, type: 3}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0

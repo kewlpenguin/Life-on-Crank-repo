@@ -297,7 +297,7 @@ public class Game_Manager_Script : MonoBehaviour
             if (currentValue != financial_last_value)
             {
                 Financial_change.Play();
-                health_last_value = currentValue;
+                financial_last_value = currentValue;
             }
         }
         if (valuetocheck == "Mental")
