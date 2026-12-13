@@ -13,7 +13,8 @@ public class Game_Manager_Script : MonoBehaviour
     public int Health = 40;
     public int Max_Health = 40;
     public int Current_Block;
-
+    public int Current_Mental_Block;
+    public int Current_Financial_Block;
 
     public int Mental = 40;
     public int Max_Mental = 40;
@@ -24,6 +25,51 @@ public class Game_Manager_Script : MonoBehaviour
 
     public int Start_bonus_number = 2;
 
+    public bool Card_slot_1_full = false;
+    public bool Card_slot_2_full = false;
+    public bool Card_slot_3_full = false;
+    public bool Card_slot_4_full = false;
+
+    public List<GameObject> Card_slots;
+    public GameObject Card_slot_1;
+    public GameObject Card_slot_2;
+    public GameObject Card_slot_3;
+    public GameObject Card_slot_4;
+    int Slots_filled = 0;
+
+    public List<GameObject> Card_choice_slots;
+    public GameObject Card_choice_slot_1;
+    public GameObject Card_choice_slot_2;
+    public GameObject Card_choice_slot_3;
+    public GameObject Card_choice_slot_4;
+    public GameObject Card_choice_slots_parent;
+
+    public List<GameObject> Taken_cards;
+
+    public List<GameObject> Temp_choices_card_reference_holder;
+
+    public int Number_of_taken_passives; // used to increment counter which determines which card slot to put new passives in
+
+    public List<GameObject> All_passive_slots;
+    public GameObject Taken_passive_cards_slot_1;
+    public GameObject Taken_passive_cards_slot_2;
+    public GameObject Taken_passive_cards_slot_3;
+    public GameObject Taken_passive_cards_slot_4;
+    public GameObject Taken_passive_cards_slot_5;
+    public GameObject Taken_passive_cards_slot_6;
+    public GameObject Taken_passive_cards_slot_7;
+    public GameObject Taken_passive_cards_slot_8;
+    public GameObject Taken_passive_cards_slot_9;
+    public GameObject Taken_passive_cards_slot_10;
+    public GameObject Taken_passive_cards_slot_11;
+    public GameObject Taken_passive_cards_slot_12;
+    public GameObject Taken_passive_cards_slot_13;
+    public GameObject Taken_passive_cards_slot_14;
+    public GameObject Taken_passive_cards_slot_15;
+
+    public GameObject Choice_screen_cover;
+    public bool Choice_made = false;
+
     // starting bonus switches
     public bool Allowance = false;
     public bool Mean_parents = false;
@@ -33,7 +79,6 @@ public class Game_Manager_Script : MonoBehaviour
     public bool Inheritance = false;
     public bool Good_genetics = false;
     public bool Intense_emotions = false;
-    public bool Capitalist = false;
     public bool Thick_skin = false;
     public bool Sensitive = false;
     public bool Risk_taker = false;
@@ -45,20 +90,7 @@ public class Game_Manager_Script : MonoBehaviour
     public bool Gifted = false;
     public bool Skinny = false;
     public bool Addictive_personality = false;
-   
-    
-    
-    
-    //passive choice switches
-    
-    public bool Become_Capitalist = false;
-    public bool Callouses = false;
-    public bool id = false;
-    public bool Gfted = false;
-    public bool Gifed = false;
-
-
-
+  
 
 
     public GameObject Energy_count_object;
@@ -68,17 +100,75 @@ public class Game_Manager_Script : MonoBehaviour
     public GameObject Financial_Slider;
 
 
-    public bool Punch_selected = false;
-    public bool Block_selected = false;
-
     public Button End_turn;
 
-    public Toggle Punch_toggle;
-    public Toggle Block_toggle;
+    public GameObject Punch_toggle; // the cards themselves
+    public GameObject Block_toggle;
 
     public Thing_To_Be_Faced Thing_We_Currently_Facing; // this is a game object reference that is set through the list of objects we could be facing
 
     public List<Thing_To_Be_Faced> Things_to_be_faced_list;
+
+
+    //List of cards to activate, 
+    public List<GameObject> List_of_cards; // all potential cards added to this list to be picked from at random
+    public List<GameObject> List_of_all_cards_in_game; // same as list of cards, but we do not remove from this list as it is used for toggling and such
+
+    // these are the choice cards, make sure they are not the display cards when adding passive cards
+    //another note, only add these to the list creator once they have a valid reference in the inspector
+    public GameObject card_1;
+    public GameObject card_2;
+    public GameObject card_3;
+    public GameObject card_4;
+    public GameObject card_5;
+    public GameObject card_6;
+    public GameObject card_7;
+    public GameObject card_8;
+    public GameObject card_9;
+    public GameObject card_10;
+    public GameObject card_11;
+    public GameObject card_12;
+    public GameObject card_13;
+    public GameObject card_14;
+    public GameObject card_15;
+    public GameObject card_16;
+    public GameObject card_17;
+    public GameObject card_18;
+    public GameObject card_19;
+    public GameObject card_20;
+    public GameObject card_21;
+    public GameObject card_22;
+    public GameObject card_23;
+    public GameObject card_24;
+    public GameObject card_25;
+    public GameObject card_26;
+    public GameObject card_27;
+    public GameObject card_28;
+    public GameObject card_29;
+    public GameObject card_30;
+    public GameObject card_31;
+    public GameObject card_32;
+    public GameObject card_33;
+    public GameObject card_34;
+    public GameObject card_35;
+    public GameObject card_36;
+    public GameObject card_37;
+    public GameObject card_38;
+    public GameObject card_39;
+    public GameObject card_40;
+    public GameObject card_41;
+    public GameObject card_42;
+    public GameObject card_43;
+    public GameObject card_44;
+    public GameObject card_45;
+    public GameObject card_46;
+    public GameObject card_47;
+    public GameObject card_48;
+    public GameObject card_49;
+
+
+
+
 
     //enemy refrences
     public GameObject Bees;
@@ -96,17 +186,34 @@ public class Game_Manager_Script : MonoBehaviour
 
 
 
-
-
-
-
     public List<GameObject> Active_enemies;
 
 
+    //passive choice switches
 
-
-
-
+    public bool Homeless = false;
+    public bool Emotional_scarring = false;
+    public bool Caffeine_addiction = false;
+    public bool Learn_karate = false;
+    public bool Become_gooner = false;
+    public bool Capitalist = false;
+    public bool Become_Capitalist = false;
+    public bool Ambulance_chaser = false;
+    public bool Copium_addict = false;
+    public bool Homeless_emporer = false;
+    public bool Eat_breakfast = false;
+    public bool Taco_bell = false;
+    public bool Looksmax = false;
+    public bool Clean_house = false;
+    public bool Alcohol_addiction = false;
+    public bool Donate_to_streamer = false;
+    public bool Get_rich_quick = false;
+    public bool Video_game = false;
+    public bool Youtuber = false;
+    public bool Lemonade = false;
+    public bool Bully = false;
+    public bool Manic = false;
+    public bool Passive_aggressive = false;
 
 
 
@@ -116,23 +223,22 @@ public class Game_Manager_Script : MonoBehaviour
 
     void Start()            // create all things to be faced then add them to things to be faced list
     {
-        Allowance = false;
-
-
         Generate_starting_bonuses();
 
         Financial_Slider.GetComponent<Slider>().maxValue = Max_Health;
         Health_Slider.GetComponent<Slider>().maxValue = Max_Health;
         Mental_Slider.GetComponent<Slider>().maxValue = Max_Mental;
 
-
-        //adds all enemies and choice scenes to the to be faced list in order that they appear
-        List_creation_cleanup();
+        List_creation_cleanup();        //adds all enemies and choice scenes to the to be faced list in order that they appear
 
         Thing_We_Currently_Facing = Things_to_be_faced_list[0]; // initializes the list
 
-        Punch_toggle.onValueChanged.AddListener(OnToggleChanged);
-        Block_toggle.onValueChanged.AddListener(OnToggleChanged); // need to add new cards here
+
+        foreach (GameObject card in List_of_all_cards_in_game) // add listener to all card toggles, we define what is called by the listener in oncardtoggled
+        {
+            GameObject captured = card;
+            card.GetComponent<Toggle>().onValueChanged.AddListener(IsOn => On_card_toggled(captured, IsOn));
+        }
 
         End_turn.onClick.AddListener(End_turn_action);
     }
@@ -155,37 +261,49 @@ public class Game_Manager_Script : MonoBehaviour
 
 
 
-    void OnToggleChanged(bool Is_toggled) // when the value of the punch card is changed we will switch the punch selected to true if it is eneabled, add cards here card
+    void On_card_toggled(GameObject Card, bool IsOn) // when a card is toggled, is it on? if it is then great 
     {
+        if (IsOn)  // turn off other switches when we flip one, 
+        {
+            foreach(GameObject card in List_of_all_cards_in_game)
+            {
+                if(card != Card)
+                {
+                    card.GetComponent<Toggle>().isOn = false; // turn that bitch off if it is not the toggle we just flipped on
+                }
+            }
+        }
 
-        Debug.Log("die");
+        if(Card.GetComponent<Card_Value_Update>().Is_Choice == true) // if it is a choice that meants it is an option on screen so this will turn it into the thing you have choosen
+        {
+           Card.GetComponent<Card_Value_Update>().Is_Choice = false;
+            Card.GetComponent<Card_Value_Update>().Was_choosen = true; // for differentiation when we are adding all the choices back to the list
 
-        if (Punch_toggle.isOn && !Punch_selected)
-        {
-            Punch_selected = true;
-            Block_selected = false;
-            Block_toggle.isOn = false;
-            return;
+            if (Card.GetComponent<Card_Value_Update>().Is_active_card)
+            {
+                Card.gameObject.transform.position = Card_slots[Slots_filled].gameObject.transform.position; // slot into next card slot
+                Slots_filled += 1;
+                Card.GetComponent<Toggle>().isOn = false; // de activate card so it doesn't say ready after you add it
+                Taken_cards.Add(Card); // for now this is just used to hide the card during choice phases
+            }
+
+            else if (Card.GetComponent<Card_Value_Update>().Is_passive_card) // this is referencing the choice card, all display cards will not be choices
+            {
+                Card.gameObject.transform.position = new Vector2(-1000,1000); // move choice card tf out the way
+                Card.GetComponent<Toggle>().isOn = false; // de activate card so it does not interfere with other stuff
+                Card.SetActive(false); // hide it so it may not interfere with other things
+
+                Taken_cards.Add(Card.GetComponent<Card_Value_Update>().Passive_slot_clone); // we want to show and hide the passive slot version on scene changes
+
+                All_passive_slots[Number_of_taken_passives].SetActive(true); //show the slot now
+                Card.GetComponent<Card_Value_Update>().Passive_slot_clone.transform.position = All_passive_slots[Number_of_taken_passives].transform.position; // move the slot clone itno position
+                Number_of_taken_passives ++; 
+
+
+
+            }
+            Choice_made = true;
         }
-        if (Block_toggle.isOn && !Block_selected)
-        {
-            Punch_selected = false;
-            Punch_toggle.isOn = false;
-            Block_selected = true;
-    
-            return;
-        }
-        if (!Punch_toggle.isOn && Punch_selected)
-        {
-            Punch_selected = false;
-            return;
-        }
-        if (!Block_toggle.isOn && Block_selected)
-        {
-            Block_selected = false;
-            return;
-        }
- 
 
     }
 
@@ -235,7 +353,9 @@ public class Game_Manager_Script : MonoBehaviour
         }
 
         Turn_number++;
+
         Current_Block = 0; // do start of turn block stuff after this
+
         if (Thick_skin) { Current_Block = 1; }
     }
 
@@ -313,9 +433,8 @@ public class Game_Manager_Script : MonoBehaviour
                     Mental = Max_Mental;
                     break;
 
-                case 2:  // implemented
-                    Max_Health += 10; // meat shield
-                    Health += 10;
+                case 2:  // implemented // meat shield
+                    Health += 15;
                     break;
 
                 case 3:  // implemented
@@ -323,11 +442,11 @@ public class Game_Manager_Script : MonoBehaviour
                     break;
 
                 case 4:
-                    Spontaneous = true; // Gain 1 random passive choice effect
+                    Spontaneous = true; // gain between -2 and +3 bonus damage on your punches
                     break;
 
                 case 5:
-                    Mean_parents = true; // mean parents -2 health per combat. punches deal 2 more damage
+                    Mean_parents = true; // mean parents -2 health per combat. punches deal 2 bonus damage
                     break;
 
                 case 6:
@@ -335,11 +454,11 @@ public class Game_Manager_Script : MonoBehaviour
                     break;
 
                 case 7:
-                    Antisocial = true; //Antisocial: start combats with 1 extra energy, start human combats with -1 energy
+                    Antisocial = true; //Antisocial: start combats with 1 extra energy, start human combats with -1 energy, just check the facinglist value, if it matches a human and the turn is 1 
                     break;
 
                 case 8:
-                    Special = true; // Special: attacks reduce incoming mental damage by 2
+                    Special = true; // Special: attacking gives 1 mental block
                     break;
 
                 case 9:
@@ -351,7 +470,7 @@ public class Game_Manager_Script : MonoBehaviour
                     break;
 
                 case 11:
-                    Intense_emotions = true; //Intense emotions: the first passive effect you gain is doubled
+                    Intense_emotions = true; //+1mental when gaining mental, -1 mental when taking mental damage
                     break;
 
                 case 12:
@@ -371,7 +490,7 @@ public class Game_Manager_Script : MonoBehaviour
                     break;
 
                 case 16:
-                    Gay = true; //Gay:  ball and chain fight is reduced to 1 hp. Bullies Gain +1 damage on all attacks
+                    Gay = true; //gay, while above 30 mental gain a 2hp shield every turn
                     break;
 
                 case 17:
@@ -390,6 +509,146 @@ public class Game_Manager_Script : MonoBehaviour
                     Addictive_personality = true; // Addictive_personality: all addiction related choices have 2x the upsides and downsides
                     break;
             }
+        }
+    }
+
+
+    void Passive_item_toggleboard(string Passive_card_name)
+    {
+        switch (Passive_card_name)
+        {
+            case "Homeless card": //Become Homeless: While below 10 financial gain a 2 financial shield per turn
+                Homeless = true;
+                break;
+
+            case "Emotional scarring card": //If you take mental damage during your turn, gain 2 mental shield
+                Emotional_scarring = true;
+                break;
+
+            case "Caffeine addiction card": //Start each combat with 2 more energy, Lose 2 financial per combat
+                Caffeine_addiction = true;
+                break;
+
+            case "Learn karate card": //Double all bonus punch damage
+                Learn_karate = true;
+                break;
+
+            case "Gooning addiction card": //Start fights with 1 less energy and heal 4 mental, cranking hog yields double mental    side note this does count as an addiction
+                Become_gooner = true;
+                break;
+
+            case "Capitalist card": //Whenever you gain money, gain 1 mental
+                Capitalist = true;
+                break;
+
+            case "Ambulance chaser card": //Whenever you take more than 8 damage from a physical attack, gain 8 dollars
+                Ambulance_chaser = true;
+                break;
+
+            case "Copium addict card": //The first time you would fall below 1 mental, gain 20. 
+                Copium_addict = true; 
+                break;
+
+            case "Homeless emporer card": //Deal 2 more damage with anything except your punch
+                Homeless_emporer = true;
+                break;
+
+            case "Eat breakfast card": //Start combats with 1 extra energy
+                Eat_breakfast = true;
+                break;
+
+            case "Travel card": //Instantly gain 15 mental and lose 5 money
+                Financial -= 5;
+                Mental += 15;
+                break;
+
+            case "Eat Taco Bell card": //instantly gain 15 mental, lose 1 hp per fight 
+                Mental += 15;
+                Taco_bell = true;
+                break;
+
+            case "Get bbl card": // punches deal 2 bonus damage for each 10 hp you have currently
+                Punch_Bonus_Damage += (Health / 10);
+                break;
+
+            case "Looksmax card": //if your hp is higher than the enemies, mog them to death (deal 5 damage per turn)
+                Looksmax = true;
+                break;
+
+            case "Sleep in card": //-1 energy every turn, gain 5 bonus damage on all attacks
+                Bonus_Damage_Independent += 5;
+                Max_Energy -= 1;
+                break;
+
+            case "Clean your house card": //-20 mental, gain mental equal to the turn number every turn
+                Mental -= 20;
+                Clean_house = true;
+                break;
+
+            case "Alchohol addiction card": // Your mental can go to -20 before losing, if your mental is above 0 take 1 mental damage per turn
+                Alcohol_addiction = true;
+                break;
+
+            case "Donate to streamer card": //lose all but 1 financial, if you lose more than 30 all outgoing damage is doubled
+                Financial -= (Financial - 1);
+                Donate_to_streamer = true;
+                break;
+
+            case "Buy get rich quick course": //-15 financial, gain 1 financial whenever you hit and enemy
+                Get_rich_quick = true;
+                break;
+
+
+            case "Video Game addicion card": //+5 mental per combat, -2 financial per combat
+                Video_game = true;
+                break;
+
+            case "Go gambling card": //-10 financial, random payout
+                int gamble = Random.Range(0, 100);
+                if(gamble < 11)
+                {
+                    Financial += 1;
+                    //play loser sound
+                }
+                if(gamble > 10 && gamble < 40)
+                {
+                    Financial += 10;
+                }
+                if(gamble > 39 && gamble < 90)
+                {
+                    Financial += 20;
+                }
+                if (gamble > 89)
+                {
+                    Financial += 50;
+                    //play jackpot music
+                }
+                break;
+
+            case "Youtuber card": //Whenever you take mental damage, gain 1 financial
+                Youtuber = true;
+                break;
+
+            case "Lemonade Stand card": //Gain 4 financial per combat
+                Lemonade = true;
+                break;
+
+            case "Sell kidney card": //lose 3 health, gain 30 financial
+                Health -= 3;
+                Financial += 30;
+                break;
+
+            case "Bully card"://gain + 1 bonus punch damage this fight every time you attack
+                Bully = true;
+                break;
+
+            case "Manic episode card": //if you spend 5 or more energy in a turn, gain 5 mental, 5 health, and 2 permanent bonus damage
+                Manic = true;
+                break;
+
+            case "Passive_aggressive card": //Whenever you lose mental, health, or financial on your turn. gain 2 bonus damage this turn
+                Passive_aggressive = true;
+                break;
         }
     }
 
@@ -435,6 +694,110 @@ public class Game_Manager_Script : MonoBehaviour
         Things_to_be_faced_list.Add(new Thing_To_Be_Faced(true, "Kids", Kids));
         Things_to_be_faced_list.Add(new Thing_To_Be_Faced(false, "Choice11", null));
 
+        // all the cards added to the card list 
+
+        List_of_cards.Add(card_1); //list of cards is the list of cards available to choose from that can be changed when we pick a card it is removed from the list
+        List_of_cards.Add(card_2);
+        List_of_cards.Add(card_3);
+        List_of_cards.Add(card_4);
+        List_of_cards.Add(card_5);
+        List_of_cards.Add(card_6);
+        List_of_cards.Add(card_7);
+        List_of_cards.Add(card_8);
+        List_of_cards.Add(card_9);
+        List_of_cards.Add(card_10);
+        List_of_cards.Add(card_11);
+        List_of_cards.Add(card_12);
+        List_of_cards.Add(card_13);
+        List_of_cards.Add(card_14);
+        List_of_cards.Add(card_15);
+        List_of_cards.Add(card_16);
+        List_of_cards.Add(card_17);
+        List_of_cards.Add(card_18);
+        List_of_cards.Add(card_19);
+        List_of_cards.Add(card_20);
+        List_of_cards.Add(card_21);
+        List_of_cards.Add(card_22);
+        List_of_cards.Add(card_23);
+        List_of_cards.Add(card_24);
+        List_of_cards.Add(card_25);
+        List_of_cards.Add(card_26);
+        List_of_cards.Add(card_27);
+
+
+
+
+        // also add them here 
+        Debug.Log("start");
+        List_of_all_cards_in_game.Add(Punch_toggle); // list of all cards in game is the list of every card no matter what, this is for toggle control and flipping all switches off
+        List_of_all_cards_in_game.Add(Block_toggle);
+        List_of_all_cards_in_game.Add(card_1);
+        List_of_all_cards_in_game.Add(card_2);
+        List_of_all_cards_in_game.Add(card_3);
+        List_of_all_cards_in_game.Add(card_4);
+        List_of_all_cards_in_game.Add(card_5);
+        List_of_all_cards_in_game.Add(card_6);
+        List_of_all_cards_in_game.Add(card_7);
+        List_of_all_cards_in_game.Add(card_8);
+        List_of_all_cards_in_game.Add(card_9);
+        List_of_all_cards_in_game.Add(card_10);
+        List_of_all_cards_in_game.Add(card_11);
+        List_of_all_cards_in_game.Add(card_12);
+        List_of_all_cards_in_game.Add(card_13);
+        List_of_all_cards_in_game.Add(card_14);
+        List_of_all_cards_in_game.Add(card_15);
+        List_of_all_cards_in_game.Add(card_16);
+        List_of_all_cards_in_game.Add(card_17);
+        List_of_all_cards_in_game.Add(card_18);
+        List_of_all_cards_in_game.Add(card_19);
+        List_of_all_cards_in_game.Add(card_20);
+        List_of_all_cards_in_game.Add(card_21);
+        List_of_all_cards_in_game.Add(card_22);
+        List_of_all_cards_in_game.Add(card_23);
+        List_of_all_cards_in_game.Add(card_24);
+        List_of_all_cards_in_game.Add(card_25);
+        List_of_all_cards_in_game.Add(card_26);
+        List_of_all_cards_in_game.Add(card_27);
+
+
+
+
+
+
+
+        Debug.Log("finish");
+
+
+
+        // all the card slot and choice positions for moving stuff
+        Card_choice_slots.Add(Card_choice_slot_1);
+        Card_choice_slots.Add(Card_choice_slot_2);
+        Card_choice_slots.Add(Card_choice_slot_3);
+        Card_choice_slots.Add(Card_choice_slot_4);
+
+        Card_slots.Add(Card_slot_1);
+        Card_slots.Add(Card_slot_2);
+        Card_slots.Add(Card_slot_3);
+        Card_slots.Add(Card_slot_4);
+
+
+        All_passive_slots.Add(Taken_passive_cards_slot_1);
+        All_passive_slots.Add(Taken_passive_cards_slot_2);
+        All_passive_slots.Add(Taken_passive_cards_slot_3);
+        All_passive_slots.Add(Taken_passive_cards_slot_4);
+        All_passive_slots.Add(Taken_passive_cards_slot_5);
+        All_passive_slots.Add(Taken_passive_cards_slot_6);
+        All_passive_slots.Add(Taken_passive_cards_slot_7);
+        All_passive_slots.Add(Taken_passive_cards_slot_8);
+        All_passive_slots.Add(Taken_passive_cards_slot_9);
+        All_passive_slots.Add(Taken_passive_cards_slot_10);
+        All_passive_slots.Add(Taken_passive_cards_slot_11);
+        All_passive_slots.Add(Taken_passive_cards_slot_12);
+        All_passive_slots.Add(Taken_passive_cards_slot_13);
+        All_passive_slots.Add(Taken_passive_cards_slot_14);
+        All_passive_slots.Add(Taken_passive_cards_slot_15);
+
+
     }
 
 
@@ -446,8 +809,8 @@ public class Game_Manager_Script : MonoBehaviour
                 Enemy_spawn_and_death_simplifier(Bees);
                     break;
 
-                case 1:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                case 1: // the first choice screen
+                Choice_screen_action_cleanup(); // contains everything involving the choice screen
                 break;
 
                 case 2: // if it is Timeout
@@ -455,7 +818,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 3:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 4:// if it is The_Goose
@@ -463,7 +826,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 5:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 6:// if it is Bulllies
@@ -471,7 +834,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 7:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 8:// if it is Slavery
@@ -479,7 +842,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 9:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 10:// if it is College
@@ -487,7 +850,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 11:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup(); 
                 break;
 
                 case 12:// if it is Taxes
@@ -495,7 +858,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 13:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 14:// if it is Depression
@@ -503,7 +866,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 15:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 16:// if it is Slavery_plus
@@ -511,7 +874,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 17:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 18:
@@ -519,7 +882,7 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 19:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Choice_screen_action_cleanup();
                 break;
 
                 case 20:// if it is Kids
@@ -527,12 +890,75 @@ public class Game_Manager_Script : MonoBehaviour
                 break;
 
                 case 21:
-                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // until choices are created just increment counter
+                Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; // will swap to the end win screen
                 break;
 
             }
     }
     
+    void Choice_screen_action_cleanup()
+    {
+        if (!Choice_screen_cover.activeInHierarchy) // only do this once then after choice made the cover screen will de activate but the switch will move on to case to first
+        {
+            foreach(GameObject card in Taken_cards)
+            {
+                card.SetActive(false);
+            }
+
+            Choice_screen_cover.SetActive(true);
+            Card_choice_slots_parent.SetActive(true);
+
+
+            for (int i = 0; i < 4; i++)
+            {
+                int Card_Choice = Random.Range(0, List_of_cards.Count - 1); // choose random card from list of cards
+
+                List_of_cards[Card_Choice].transform.position = Card_choice_slots[i].transform.position; // move card to choice slot
+                List_of_cards[Card_Choice].SetActive(true); // make it visible and clickable
+                List_of_cards[Card_Choice].gameObject.GetComponent<Card_Value_Update>().Is_Choice = true; // is choice will be so that we can click it and have the behavior be different from when we own it
+
+                Temp_choices_card_reference_holder.Add(List_of_cards[Card_Choice]);
+
+                List_of_cards.RemoveAt(Card_Choice); // remove the card choosen as a possible pull from the list. if it is not choosen then add it back to the list afterwards
+            }
+        }
+
+        if (Choice_made) // add back the temp taken away choice cards and clear the temp list
+        {
+            Choice_made = false; // reset for next choosing faze
+            Choice_screen_cover.SetActive(false);
+            Card_choice_slots_parent.SetActive(false);
+
+            foreach (GameObject card in Temp_choices_card_reference_holder)
+            {
+                if (!card.gameObject.GetComponent<Card_Value_Update>().Was_choosen) // if we took the card do not add it back to the pool
+                {
+                    List_of_cards.Add(card); // this is where we add the card to the list again
+                    card.gameObject.SetActive(false);
+                    card.gameObject.transform.position = new Vector2(-1000, 1000); // move out the way
+                }
+
+
+                else if (card.gameObject.GetComponent<Card_Value_Update>().Was_choosen) //veryimportant
+                {
+                    Passive_item_toggleboard(card.name); // the name of the parent object of the card, depending on this we will flip a desired bool and or activate other effects
+                }
+
+
+            }
+
+            Temp_choices_card_reference_holder.Clear();
+
+            foreach (GameObject card in Taken_cards) // at the beggining we hid all our taken cards, now we will change to the next combat screen and display them again
+            {
+                    card.SetActive(true);
+            }
+
+            Thing_We_Currently_Facing = Things_to_be_faced_list[(Things_to_be_faced_list.IndexOf(Thing_We_Currently_Facing) + 1)]; //face next thing
+        }
+
+    }
+
 
     void Enemy_spawn_and_death_simplifier(GameObject Enemy_object)
     {
@@ -564,11 +990,19 @@ public class Game_Manager_Script : MonoBehaviour
             Allowance_call();
             Turn_number = 1;
             Energy = Max_Energy;
+            Deselect_all_cards();
+
             Debug.Log(Enemy_object.name + "ded lol");
         }
     }
 
 
+    void Deselect_all_cards() // for when we switch to the choice screen or whatever
+    {
+        Punch_toggle.GetComponent<Toggle>().isOn = false;
+
+        Block_toggle.GetComponent<Toggle>().isOn = false;
+    }
 
     void Update_health_values() // update health bars
     {
