@@ -24,7 +24,15 @@ public class Enemy_Control : MonoBehaviour
         {
             if (Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_toggle.GetComponent<Toggle>().isOn)
             {
-                Take_damage(Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Damage);
+                if (Game_manager_reference.GetComponent<Game_Manager_Script>().Spontaneous)
+                {
+                    Take_damage(Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Bonus_Damage_Independent + Random.Range(-2,3));
+                }
+                else
+                {
+                    Take_damage(Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Bonus_Damage + Game_manager_reference.GetComponent<Game_Manager_Script>().Bonus_Damage_Independent);
+                }
+
                 Debug.Log(Game_manager_reference.GetComponent<Game_Manager_Script>().Punch_Damage);
                 Game_manager_reference.GetComponent<Game_Manager_Script>().Energy -= Punch_toggle.GetComponent<Card_Value_Update>().Energy_cost;   // punch this enemy and subtract an energy from the player
             }
@@ -38,6 +46,12 @@ public class Enemy_Control : MonoBehaviour
                 Game_manager_reference.GetComponent<Game_Manager_Script>().Energy -= Block_toggle.GetComponent<Card_Value_Update>().Energy_cost;   // punch this enemy and subtract an energy from the player
             }
         }
+
+
+
+
+
+
 
 
 

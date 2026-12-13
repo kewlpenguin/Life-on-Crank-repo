@@ -90,14 +90,28 @@ public class Game_Manager_Script : MonoBehaviour
     public bool Gifted = false;
     public bool Skinny = false;
     public bool Addictive_personality = false;
-  
 
+
+    public GameObject Start_bonus_card1;
+    public GameObject Start_bonus_card2;
+
+
+    public List<string> Start_bonuses;
+
+    public string Start_bonus_1;
+    public string Start_bonus_2;
+    public int Start_bonuses_given;
 
     public GameObject Energy_count_object;
 
     public GameObject Health_Slider;
     public GameObject Mental_Slider;
     public GameObject Financial_Slider;
+
+    public AudioSource Punch;
+    public AudioSource Mental_change;
+    public AudioSource Financial_change;
+    public AudioSource Health_change;
 
 
     public Button End_turn;
@@ -216,14 +230,20 @@ public class Game_Manager_Script : MonoBehaviour
     public bool Passive_aggressive = false;
 
 
-
-
-
+    public int Mental_last_value;
+    public int health_last_value;
+    public int financial_last_value;
 
 
     void Start()            // create all things to be faced then add them to things to be faced list
     {
+        Start_bonuses.Add(Start_bonus_1);
+        Start_bonuses.Add(Start_bonus_2);
         Generate_starting_bonuses();
+
+        Start_bonus_card1.transform.GetChild(3).GetComponent<TextMeshProUGUI>().text = Start_bonus_1;
+        Start_bonus_card2.transform.GetChild(3).GetComponent<TextMeshProUGUI>().text = Start_bonus_2;
+
 
         Financial_Slider.GetComponent<Slider>().maxValue = Max_Health;
         Health_Slider.GetComponent<Slider>().maxValue = Max_Health;
@@ -247,6 +267,9 @@ public class Game_Manager_Script : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        CheckValue(Health, "health");
+        CheckValue(Financial, "financial");
+        CheckValue(Mental, "Mental");
         Energy_count_object.GetComponent<TextMeshProUGUI>().text = Energy.ToString() + "/" + Max_Energy.ToString();
 
         // update health bars
@@ -259,7 +282,34 @@ public class Game_Manager_Script : MonoBehaviour
 
     }
 
+    void CheckValue(int currentValue, string valuetocheck)
+    {
+        if(valuetocheck == "health")
+        {
+            if (currentValue != health_last_value)
+            {
+                Health_change.Play();
+                health_last_value = currentValue;
+            }
+        }
+        if (valuetocheck == "financial")
+        {
+            if (currentValue != financial_last_value)
+            {
+                Financial_change.Play();
+                health_last_value = currentValue;
+            }
+        }
+        if (valuetocheck == "Mental")
+        {
+            if (currentValue != Mental_last_value)
+            {
+                Mental_change.Play();
+                Mental_last_value = currentValue;
+            }
+        }
 
+    }
 
     void On_card_toggled(GameObject Card, bool IsOn) // when a card is toggled, is it on? if it is then great 
     {
@@ -307,7 +357,7 @@ public class Game_Manager_Script : MonoBehaviour
 
     }
 
-
+  
 
     void End_turn_action() // when happens fill energy and take incoming damage
     {
@@ -341,11 +391,39 @@ public class Game_Manager_Script : MonoBehaviour
                         break;
 
                     case 2:
-                        Mental -= Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count];
+                        int incoming_damage1 = Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count];
+                        int incoming_after_block1 = incoming_damage1 - Current_Mental_Block;
+
+                        if (incoming_after_block1 < 0) { incoming_after_block = 0; }// so we dont heal the player for over blocking
+
+                        if (Current_Block < incoming_damage1)
+                        {
+                            Current_Block = 0;
+                        }
+                        else if (Current_Block > incoming_damage1)
+                        {
+                            Current_Block -= incoming_damage1;
+                        }
+
+                        Mental -= incoming_after_block1; // same as above but with the damage values
                         break;
 
                     case 3:
-                        Financial -= Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count];
+                        int incoming_damage2 = Enemy.GetComponent<Enemy_Control>().Damage_value[(Turn_number - 1) % Enemy.GetComponent<Enemy_Control>().Damage_value.Count];
+                        int incoming_after_block2 = incoming_damage2- Current_Financial_Block;
+
+                        if (incoming_after_block2 < 0) { incoming_after_block = 0; }// so we dont heal the player for over blocking
+
+                        if (Current_Block < incoming_damage2)
+                        {
+                            Current_Block = 0;
+                        }
+                        else if (Current_Block > incoming_damage2)
+                        {
+                            Current_Block -= incoming_damage2;
+                        }
+
+                        Mental -= incoming_after_block2; // same as above but with the damage values
                         break;
 
                 }
@@ -353,7 +431,9 @@ public class Game_Manager_Script : MonoBehaviour
         }
 
         Turn_number++;
-
+        if (Mean_parents) { Health -= 2;  }
+        Current_Financial_Block = 0;
+        Current_Mental_Block = 0;
         Current_Block = 0; // do start of turn block stuff after this
 
         if (Thick_skin) { Current_Block = 1; }
@@ -418,7 +498,7 @@ public class Game_Manager_Script : MonoBehaviour
         }
     }
 
-    void Generate_starting_bonuses()
+    void Generate_starting_bonuses() // 
     {
 
         for (int i = 0; i < Start_bonus_number; i++)// give number of start bonuses based on bonus num
@@ -431,82 +511,133 @@ public class Game_Manager_Script : MonoBehaviour
                 case 1: // implemented
                     Health = Max_Health; // good healthcare
                     Mental = Max_Mental;
+                    Start_bonuses[Start_bonuses_given] = "good healthcare start full health";
+                    Start_bonuses_given++;
                     break;
 
                 case 2:  // implemented // meat shield
                     Health += 15;
+                    Start_bonuses[Start_bonuses_given] = "meat shield +15 health";
+                    Start_bonuses_given++;
                     break;
 
                 case 3:  // implemented
                     Financial += 10; //rich parents
+                    Start_bonuses[Start_bonuses_given] = "rich parents +10 starting money";
+                    Start_bonuses_given++;
                     break;
 
-                case 4:
+                case 4: //done
                     Spontaneous = true; // gain between -2 and +3 bonus damage on your punches
+                    Start_bonuses[Start_bonuses_given] = "Spontaneous gain between -2 and +3 bonus damage on your punches";
+                    Start_bonuses_given++;
                     break;
 
                 case 5:
                     Mean_parents = true; // mean parents -2 health per combat. punches deal 2 bonus damage
+                    Start_bonuses[Start_bonuses_given] = "mean parents -2 health per combat. punches deal 2 bonus damage";
+                    Start_bonuses_given++;
+                    Punch_Bonus_Damage += 2;
                     break;
 
                 case 6:
-                    Born_in_the_USA = true; // born in the usa. give the player a one time use insta kill gun
+                    /*
+                Born_in_the_USA = true; // born in the usa. give the player a one time use insta kill gun
+                Start_bonuses[Start_bonuses_given] = "start full health";
+                Start_bonuses_given++;
+                     */
                     break;
 
-                case 7:
-                    Antisocial = true; //Antisocial: start combats with 1 extra energy, start human combats with -1 energy, just check the facinglist value, if it matches a human and the turn is 1 
+            case 7:
+                /*
+               Antisocial = true; //Antisocial: start combats with 1 extra energy, start human combats with -1 energy, just check the facinglist value, if it matches a human and the turn is 1 
+               Start_bonuses[Start_bonuses_given] = "start full health";
+               Start_bonuses_given++;
+                    */
                     break;
 
-                case 8:
-                    Special = true; // Special: attacking gives 1 mental block
+               case 8:
+                   Special = true; // Special: attacking gives 1 mental block
+                   Start_bonuses[Start_bonuses_given] = "Special: attacking gives 1 mental block";
+                   Start_bonuses_given++;
+                   break;
+
+               case 9:
+                   /*
+                  Inheritance = true; // inheritance: after challenge 9 gain 25 dollars
+                  Start_bonuses[Start_bonuses_given] = "start full health";
+                  Start_bonuses_given++;
+                   */
                     break;
 
-                case 9:
-                    Inheritance = true; // inheritance: after challenge 9 gain 25 dollars
-                    break;
+               case 10:
+                   Good_genetics = true; // Good Genetics: punches deal 1 more damage
+                   Start_bonuses[Start_bonuses_given] = "Good Genetics: punches deal 1 more damage";
+                   Start_bonuses_given++;
+                   break;
 
-                case 10:
-                    Good_genetics = true; // Good Genetics: punches deal 1 more damage
-                    break;
-
-                case 11:
-                    Intense_emotions = true; //+1mental when gaining mental, -1 mental when taking mental damage
+               case 11:
+                   /*
+                   Intense_emotions = true; //+1mental when gaining mental, -1 mental when taking mental damage
+                   Start_bonuses[Start_bonuses_given] = "start full health";
+                   Start_bonuses_given++;
+                   */
                     break;
 
                 case 12:
                     Sensitive = true; //Sensitive: Heal 3 mental per combat
+                    Start_bonuses[Start_bonuses_given] = "Sensitive: Heal 3 mental per combat";
+                    Start_bonuses_given++;
                     break;
 
                 case 13:
                     Thick_skin = true; // Thick skin: gives 1 physical block per turn
+                    Start_bonuses[Start_bonuses_given] = "Thick skin: gives 1 physical block per turn";
+                    Start_bonuses_given++;
                     break;
 
                 case 14:
+                    /*
                     Risk_taker = true;//Risk taker: when below 10 health increase all damage dealt by 50%
+                    */
                     break;
 
                 case 15:
+                    /*
                     Thirsty_parents = true; // Thirsty parents: starting mental - 10, Money gained during slavery is doubled
+                    */
                     break;
 
                 case 16:
+                    /*
                     Gay = true; //gay, while above 30 mental gain a 2hp shield every turn
+                    */
                     break;
 
                 case 17:
                     Masochist = true; // Masochist: gain 4 hp the first time you take physical damage each combat
+                    Start_bonuses[Start_bonuses_given] = "Masochist: gain 4 hp the first time you take physical damage each combat";
+                    Start_bonuses_given++;
                     break;
 
                 case 18:
+                    /*
                     Gifted = true; // Gifted: when gaining mental, gain 1 more
+                    Start_bonuses[Start_bonuses_given] = "Sensitive: Heal 3 mental per combat";
+                    Start_bonuses_given++;
+                    */
                     break;
 
                 case 19:
+                    /*
                     Skinny = true;//Skinny: -10 max hp and current hp, start combats with 2 extra energy     (needsif statement for if this effects current health) 
+                    */
                     break;
 
                 case 20: 
                     Addictive_personality = true; // Addictive_personality: all addiction related choices have 2x the upsides and downsides
+                    Start_bonuses[Start_bonuses_given] = "Addictive_personality: all addiction related choices have 2x the upsides and downsides";
+                    Start_bonuses_given++;
                     break;
             }
         }
@@ -603,7 +734,7 @@ public class Game_Manager_Script : MonoBehaviour
                 Video_game = true;
                 break;
 
-            case "Go gambling card": //-10 financial, random payout
+            case "Go gambling card": //-10 financial, random payout done
                 int gamble = Random.Range(0, 100);
                 if(gamble < 11)
                 {
