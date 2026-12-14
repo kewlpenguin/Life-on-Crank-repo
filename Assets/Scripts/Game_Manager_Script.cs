@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections.Generic;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
 public class Game_Manager_Script : MonoBehaviour
 {
     public int Max_Energy = 3;
@@ -70,6 +71,9 @@ public class Game_Manager_Script : MonoBehaviour
     public GameObject Choice_screen_cover;
     public bool Choice_made = false;
 
+    public GameObject titlescreen;
+
+
     public int Energy_per_turn_spend_counter;
 
     // starting bonus switches
@@ -125,9 +129,19 @@ public class Game_Manager_Script : MonoBehaviour
     public GameObject Punch_toggle; // the cards themselves
     public GameObject Block_toggle;
 
+
     public Thing_To_Be_Faced Thing_We_Currently_Facing; // this is a game object reference that is set through the list of objects we could be facing
 
     public List<Thing_To_Be_Faced> Things_to_be_faced_list;
+
+
+
+
+    public GameObject It_is_what_it_is;
+    public GameObject Hit_vape;
+    public GameObject Only_fanse;
+   
+
 
 
     //List of cards to activate, 
@@ -167,24 +181,7 @@ public class Game_Manager_Script : MonoBehaviour
     public GameObject card_29;
     public GameObject card_30;
     public GameObject card_31;
-    public GameObject card_32;
-    public GameObject card_33;
-    public GameObject card_34;
-    public GameObject card_35;
-    public GameObject card_36;
-    public GameObject card_37;
-    public GameObject card_38;
-    public GameObject card_39;
-    public GameObject card_40;
-    public GameObject card_41;
-    public GameObject card_42;
-    public GameObject card_43;
-    public GameObject card_44;
-    public GameObject card_45;
-    public GameObject card_46;
-    public GameObject card_47;
-    public GameObject card_48;
-    public GameObject card_49;
+   
 
 
 
@@ -271,6 +268,16 @@ public class Game_Manager_Script : MonoBehaviour
     }
 
 
+    private void OnMouseDown()
+    {
+        if (titlescreen.activeInHierarchy)
+        {
+            titlescreen.SetActive(false);
+            Start_bonus_card1.SetActive(false);
+            Start_bonus_card2.SetActive(false);
+        }
+    }
+
     // Update is called once per frame
     void Update()
     {
@@ -289,6 +296,13 @@ public class Game_Manager_Script : MonoBehaviour
         {
             Fuckoff_massive_scene_control_switch(); // shows and hides things as needed, acts as scene controll without switching scenes
         }
+
+        if(Mental <= 0|| Health <= 0 || Financial <= 0)
+        {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        }
+
+
 
     }
 
@@ -457,7 +471,10 @@ public class Game_Manager_Script : MonoBehaviour
 
         foreach(GameObject activeenemy in Active_enemies)
         {
-            activeenemy.gameObject.GetComponent<Enemy_Control>().Call_looksmax();
+            if (Looksmax)
+            {
+                activeenemy.gameObject.GetComponent<Enemy_Control>().Call_looksmax();
+            }
         }
  
 
@@ -902,7 +919,11 @@ public class Game_Manager_Script : MonoBehaviour
         List_of_cards.Add(card_25);
         List_of_cards.Add(card_26);
         List_of_cards.Add(card_27);
-
+        List_of_cards.Add(card_28);
+        List_of_cards.Add(card_29);
+        List_of_cards.Add(card_30);
+        List_of_cards.Add(card_31);
+       
 
 
 

@@ -57,7 +57,26 @@ public class Enemy_Control : MonoBehaviour
             }
         }
 
-
+        if (Game_manager_reference.GetComponent<Game_Manager_Script>().Energy > Game_manager_reference.GetComponent<Game_Manager_Script>().It_is_what_it_is.GetComponent<Card_Value_Update>().Energy_cost)
+        {
+            if (Game_manager_reference.GetComponent<Game_Manager_Script>().It_is_what_it_is.GetComponent<Toggle>().isOn)
+            {
+                Game_manager_reference.GetComponent<Game_Manager_Script>().Current_Mental_Block += Game_manager_reference.GetComponent<Game_Manager_Script>().It_is_what_it_is.GetComponent<Card_Value_Update>().Block;
+                Game_manager_reference.GetComponent<Game_Manager_Script>().Energy -= Game_manager_reference.GetComponent<Game_Manager_Script>().It_is_what_it_is.GetComponent<Card_Value_Update>().Energy_cost;   // punch this enemy and subtract an energy from the player
+                if (Game_manager_reference.GetComponent<Game_Manager_Script>().Manic) { Game_manager_reference.GetComponent<Game_Manager_Script>().Energy_per_turn_spend_counter += Game_manager_reference.GetComponent<Game_Manager_Script>().It_is_what_it_is.GetComponent<Card_Value_Update>().Energy_cost; }
+            }
+        }
+        // this format works for all actives, just change the reference name
+        if (Game_manager_reference.GetComponent<Game_Manager_Script>().Energy > Game_manager_reference.GetComponent<Game_Manager_Script>().Hit_vape.GetComponent<Card_Value_Update>().Energy_cost)
+        {
+            if (Game_manager_reference.GetComponent<Game_Manager_Script>().Hit_vape.GetComponent<Toggle>().isOn)
+            {
+                Game_manager_reference.GetComponent<Game_Manager_Script>().Current_Block += Game_manager_reference.GetComponent<Game_Manager_Script>().Hit_vape.GetComponent<Card_Value_Update>().Block;
+                Game_manager_reference.GetComponent<Game_Manager_Script>().Energy -= Game_manager_reference.GetComponent<Game_Manager_Script>().Hit_vape.GetComponent<Card_Value_Update>().Energy_cost;   // punch this enemy and subtract an energy from the player
+                Game_manager_reference.GetComponent<Game_Manager_Script>().Hit_vape.GetComponent<Card_Value_Update>().Block += 1;
+                if (Game_manager_reference.GetComponent<Game_Manager_Script>().Manic) { Game_manager_reference.GetComponent<Game_Manager_Script>().Energy_per_turn_spend_counter += 1; }
+            }
+        }
 
 
 
@@ -77,6 +96,7 @@ public class Enemy_Control : MonoBehaviour
     {
         Punch_toggle = GameObject.Find("Punch toggle");
         Block_toggle = GameObject.Find("Block toggle");
+
         Game_manager_reference = GameObject.Find("Game Manager");
 
 

@@ -51,6 +51,13 @@ public class Card_Value_Update : MonoBehaviour
                 Punch_text();
                 break;
 
+            case "Hit vape":
+                Punch_text();
+                break;
+
+
+
+
             case "Block toggle":
                 gameObject.transform.GetChild(4).GetComponent<TextMeshProUGUI>().text = "Block " + Block.ToString() + " incoming Physical Damage";
 
